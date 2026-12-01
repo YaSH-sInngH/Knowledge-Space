@@ -1,0 +1,1 @@
+- [x] ISS-20261201-1618 — Correct the Python TOC and align depth, sequencing, cross-references, and version guidance with the approved review (spec: docs/specs/ISS-20261201-1618-python-toc.md). [2026-12-01 16:20]
