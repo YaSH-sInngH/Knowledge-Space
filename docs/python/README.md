@@ -19,8 +19,8 @@ This README remains the TOC. Write one Markdown file per numbered section in thi
 ### Section Numbers and Filenames
 
 - Use `chapter.section` for sections, such as `1.1` and `1.2`, and `chapter.section.topic` for nested topics, such as `0.1.1`.
-- Name section files `p3c<chapter>.<section>-<lowercase-hyphenated-title>.md`. The `p3` prefix identifies Python; it stays the same across all TOC parts.
-- Examples: `1.1 print()` → `p3c1.1-print.md`; `1.2 Comments and docstrings` → `p3c1.2-comments-and-docstrings.md`; `0.1 What Python Is` → `p3c0.1-what-python-is.md`.
+- Name section files `p<part>c<chapter>.<section>-<lowercase-hyphenated-title>.md`. The `p` number identifies the TOC part: `p0` for Orientation, `p1` for Python Basics, `p2` for Intermediate Python, and `p3` for Advanced Python.
+- Examples: Part 1 section `1.1 print()` → `p1c1.1-print.md`; Part 1 section `1.2 Comments and docstrings` → `p1c1.2-comments-and-docstrings.md`; Part 0 section `0.1 What Python Is` → `p0c0.1-what-python-is.md`; Part 2 section `15.1 Classes and objects` → `p2c15.1-classes-and-objects.md`.
 - Keep nested topics within their parent section file by default. For example, topic `0.1.1` belongs in the `0.1` section file.
 - Use concise descriptive slugs, lowercase letters, digits, and hyphens; omit Markdown markup and punctuation from the title portion of filenames.
 - Preserve section identifiers when adding content; append new sections where practical. If numbering changes, update affected filenames and links together.
@@ -100,161 +100,161 @@ All 116 sections below have lesson files. Each lesson includes explanations, exa
 
 ### Chapter 1: First Program and Syntax
 
-- [1.1 `print()`](p3c1.1-print.md)
-- [1.2 Comments and docstrings](p3c1.2-comments-and-docstrings.md)
-- [1.3 Indentation rules](p3c1.3-indentation-rules.md)
-- [1.4 Statements, expressions, line continuation](p3c1.4-statements-expressions-and-line-continuation.md)
-- [1.5 Identifiers and naming rules](p3c1.5-identifiers-and-naming-rules.md)
-- [1.6 Keywords and soft keywords (`match` / `case`: 3.10+, `type`: 3.12+, `lazy`: 3.15+)](p3c1.6-keywords-and-soft-keywords.md)
-- [1.7 PEP 8 introduction](p3c1.7-pep-8-introduction.md)
+- [1.1 `print()`](p1c1.1-print.md)
+- [1.2 Comments and docstrings](p1c1.2-comments-and-docstrings.md)
+- [1.3 Indentation rules](p1c1.3-indentation-rules.md)
+- [1.4 Statements, expressions, line continuation](p1c1.4-statements-expressions-and-line-continuation.md)
+- [1.5 Identifiers and naming rules](p1c1.5-identifiers-and-naming-rules.md)
+- [1.6 Keywords and soft keywords (`match` / `case`: 3.10+, `type`: 3.12+, `lazy`: 3.15+)](p1c1.6-keywords-and-soft-keywords.md)
+- [1.7 PEP 8 introduction](p1c1.7-pep-8-introduction.md)
 
 ### Chapter 2: Variables and Data Types
 
-- [2.1 Variables, assignment, multiple assignment, swapping](p3c2.1-variables-and-assignment.md)
-- [2.2 Dynamic typing and `type()`](p3c2.2-dynamic-typing-and-type.md)
-- [2.3 Names vs objects, `id()`, `is` vs `==`](p3c2.3-names-objects-identity-and-equality.md)
-- [2.4 Mutable vs immutable](p3c2.4-mutable-and-immutable-objects.md)
-- [2.5 Aliasing: multiple names can refer to the same object](p3c2.5-aliasing-and-shared-objects.md)
-- [2.6 Numbers: `int` (arbitrary precision), `float`, `complex`](p3c2.6-integer-float-and-complex-numbers.md)
-- [2.7 `bool`, `None`](p3c2.7-booleans-and-none.md)
-- [2.8 Type conversion and casting](p3c2.8-type-conversion.md)
-- [2.9 Floating-point precision issues](p3c2.9-floating-point-precision.md)
-- [2.10 `Decimal` and `Fraction` (introduction)](p3c2.10-decimal-and-fraction-overview.md)
-- [2.11 Constants (convention)](p3c2.11-constants-by-convention.md)
+- [2.1 Variables, assignment, multiple assignment, swapping](p1c2.1-variables-and-assignment.md)
+- [2.2 Dynamic typing and `type()`](p1c2.2-dynamic-typing-and-type.md)
+- [2.3 Names vs objects, `id()`, `is` vs `==`](p1c2.3-names-objects-identity-and-equality.md)
+- [2.4 Mutable vs immutable](p1c2.4-mutable-and-immutable-objects.md)
+- [2.5 Aliasing: multiple names can refer to the same object](p1c2.5-aliasing-and-shared-objects.md)
+- [2.6 Numbers: `int` (arbitrary precision), `float`, `complex`](p1c2.6-integer-float-and-complex-numbers.md)
+- [2.7 `bool`, `None`](p1c2.7-booleans-and-none.md)
+- [2.8 Type conversion and casting](p1c2.8-type-conversion.md)
+- [2.9 Floating-point precision issues](p1c2.9-floating-point-precision.md)
+- [2.10 `Decimal` and `Fraction` (introduction)](p1c2.10-decimal-and-fraction-overview.md)
+- [2.11 Constants (convention)](p1c2.11-constants-by-convention.md)
 
 ### Chapter 3: Operators
 
-- [3.1 Arithmetic (`+ - * / // % **`)](p3c3.1-arithmetic-operators.md)
-- [3.2 Comparison and chained comparison](p3c3.2-comparisons-and-chained-comparisons.md)
-- [3.3 Logical (`and or not`), short-circuit evaluation](p3c3.3-logical-operators-and-short-circuiting.md)
-- [3.4 Bitwise (`& | ^ ~ << >>`)](p3c3.4-bitwise-operators.md)
-- [3.5 Assignment and augmented assignment](p3c3.5-assignment-and-augmented-assignment.md)
-- [3.6 Identity (`is`) and membership (`in`)](p3c3.6-identity-and-membership.md)
-- [3.7 Walrus operator `:=`](p3c3.7-walrus-assignment-expression.md)
-- [3.8 Operator precedence](p3c3.8-operator-precedence.md)
-- [3.9 Truthiness and falsiness](p3c3.9-truthiness-and-falsiness.md)
+- [3.1 Arithmetic (`+ - * / // % **`)](p1c3.1-arithmetic-operators.md)
+- [3.2 Comparison and chained comparison](p1c3.2-comparisons-and-chained-comparisons.md)
+- [3.3 Logical (`and or not`), short-circuit evaluation](p1c3.3-logical-operators-and-short-circuiting.md)
+- [3.4 Bitwise (`& | ^ ~ << >>`)](p1c3.4-bitwise-operators.md)
+- [3.5 Assignment and augmented assignment](p1c3.5-assignment-and-augmented-assignment.md)
+- [3.6 Identity (`is`) and membership (`in`)](p1c3.6-identity-and-membership.md)
+- [3.7 Walrus operator `:=`](p1c3.7-walrus-assignment-expression.md)
+- [3.8 Operator precedence](p1c3.8-operator-precedence.md)
+- [3.9 Truthiness and falsiness](p1c3.9-truthiness-and-falsiness.md)
 
 ### Chapter 4: Strings
 
-- [4.1 Creating strings: single, double, triple quotes, raw strings](p3c4.1-creating-strings.md)
-- [4.2 Escape sequences](p3c4.2-escape-sequences.md)
-- [4.3 Indexing and slicing](p3c4.3-string-indexing-and-slicing.md)
-- [4.4 Immutability](p3c4.4-string-immutability.md)
-- [4.5 Common methods (`split join strip replace find startswith` and others)](p3c4.5-common-string-methods.md)
-- [4.6 Formatting: `%`, `str.format()`, f-strings (including f-string syntax changes in 3.12), format spec mini-language](p3c4.6-string-formatting.md)
-- [4.7 Template strings (t-strings, added in 3.14)](p3c4.7-template-strings.md)
-- [4.8 Unicode and encoding basics, `bytes` vs `str`](p3c4.8-unicode-encoding-and-bytes.md)
+- [4.1 Creating strings: single, double, triple quotes, raw strings](p1c4.1-creating-strings.md)
+- [4.2 Escape sequences](p1c4.2-escape-sequences.md)
+- [4.3 Indexing and slicing](p1c4.3-string-indexing-and-slicing.md)
+- [4.4 Immutability](p1c4.4-string-immutability.md)
+- [4.5 Common methods (`split join strip replace find startswith` and others)](p1c4.5-common-string-methods.md)
+- [4.6 Formatting: `%`, `str.format()`, f-strings (including f-string syntax changes in 3.12), format spec mini-language](p1c4.6-string-formatting.md)
+- [4.7 Template strings (t-strings, added in 3.14)](p1c4.7-template-strings.md)
+- [4.8 Unicode and encoding basics, `bytes` vs `str`](p1c4.8-unicode-encoding-and-bytes.md)
 
 ### Chapter 5: Input and Output
 
-- [5.1 `input()`](p3c5.1-input.md)
-- [5.2 `print()` arguments (`sep`, `end`, `file`, `flush`)](p3c5.2-print-arguments.md)
-- [5.3 Formatted output](p3c5.3-formatted-output.md)
+- [5.1 `input()`](p1c5.1-input.md)
+- [5.2 `print()` arguments (`sep`, `end`, `file`, `flush`)](p1c5.2-print-arguments.md)
+- [5.3 Formatted output](p1c5.3-formatted-output.md)
 
 ### Chapter 6: Control Flow
 
-- [6.1 `if` / `elif` / `else`](p3c6.1-if-elif-and-else.md)
-- [6.2 Conditional expressions (ternary)](p3c6.2-conditional-expressions.md)
-- [6.3 `while` loops](p3c6.3-while-loops.md)
-- [6.4 `for` loops](p3c6.4-for-loops.md)
-- [6.5 `range()`](p3c6.5-range.md)
-- [6.6 `break`, `continue`](p3c6.6-break-and-continue.md)
-- [6.7 Loop `else`](p3c6.7-loop-else.md)
-- [6.8 `pass`](p3c6.8-pass.md)
-- [6.9 Nested loops](p3c6.9-nested-loops.md)
-- [6.10 Pitfalls when modifying a collection during iteration](p3c6.10-mutation-during-iteration.md)
-- [6.11 `match` / `case` structural pattern matching (added in 3.10): literal, capture, sequence, mapping, class, OR, guard, wildcard patterns](p3c6.11-structural-pattern-matching.md)
+- [6.1 `if` / `elif` / `else`](p1c6.1-if-elif-and-else.md)
+- [6.2 Conditional expressions (ternary)](p1c6.2-conditional-expressions.md)
+- [6.3 `while` loops](p1c6.3-while-loops.md)
+- [6.4 `for` loops](p1c6.4-for-loops.md)
+- [6.5 `range()`](p1c6.5-range.md)
+- [6.6 `break`, `continue`](p1c6.6-break-and-continue.md)
+- [6.7 Loop `else`](p1c6.7-loop-else.md)
+- [6.8 `pass`](p1c6.8-pass.md)
+- [6.9 Nested loops](p1c6.9-nested-loops.md)
+- [6.10 Pitfalls when modifying a collection during iteration](p1c6.10-mutation-during-iteration.md)
+- [6.11 `match` / `case` structural pattern matching (added in 3.10): literal, capture, sequence, mapping, class, OR, guard, wildcard patterns](p1c6.11-structural-pattern-matching.md)
 
 ### Chapter 7: Data Structures: Lists and Tuples
 
-- [7.1 Lists: creation, indexing, slicing, methods, copying (shallow vs deep), sorting (`sort` vs `sorted`, `key`, `reverse`), stacks, and queue trade-offs (brief `collections.deque` overview)](p3c7.1-lists.md)
-- [7.2 Tuples: immutability, packing and unpacking, extended unpacking (`first, *rest = values`), single-element tuples](p3c7.2-tuples-and-unpacking.md)
-- [7.3 Named tuples (introduction)](p3c7.3-named-tuples-overview.md)
-- [7.4 Nested structures: shared mutable elements, repeated-list pitfalls, and why an immutable tuple can contain mutable objects](p3c7.4-nested-structures-and-shared-mutation.md)
+- [7.1 Lists: creation, indexing, slicing, methods, copying (shallow vs deep), sorting (`sort` vs `sorted`, `key`, `reverse`), stacks, and queue trade-offs (brief `collections.deque` overview)](p1c7.1-lists.md)
+- [7.2 Tuples: immutability, packing and unpacking, extended unpacking (`first, *rest = values`), single-element tuples](p1c7.2-tuples-and-unpacking.md)
+- [7.3 Named tuples (introduction)](p1c7.3-named-tuples-overview.md)
+- [7.4 Nested structures: shared mutable elements, repeated-list pitfalls, and why an immutable tuple can contain mutable objects](p1c7.4-nested-structures-and-shared-mutation.md)
 
 ### Chapter 8: Data Structures: Dictionaries, Sets, and Frozen Types
 
-- [8.1 Dictionaries: creation, access, `get`, `setdefault`, `update`, `pop`, views (`keys values items`), insertion order, merge operators `|` and `|=`](p3c8.1-dictionaries.md)
-- [8.2 Sets: set operations, set methods](p3c8.2-sets.md)
-- [8.3 `frozenset`](p3c8.3-frozenset.md)
-- [8.4 `frozendict` (new built-in type in 3.15)](p3c8.4-frozendict.md)
-- [8.5 Hashability](p3c8.5-hashability.md)
-- [8.6 Choosing the right data structure](p3c8.6-choosing-data-structures.md)
+- [8.1 Dictionaries: creation, access, `get`, `setdefault`, `update`, `pop`, views (`keys values items`), insertion order, merge operators `|` and `|=`](p1c8.1-dictionaries.md)
+- [8.2 Sets: set operations, set methods](p1c8.2-sets.md)
+- [8.3 `frozenset`](p1c8.3-frozenset.md)
+- [8.4 `frozendict` (new built-in type in 3.15)](p1c8.4-frozendict.md)
+- [8.5 Hashability](p1c8.5-hashability.md)
+- [8.6 Choosing the right data structure](p1c8.6-choosing-data-structures.md)
 
 ### Chapter 9: Comprehensions and Iteration
 
-- [9.1 List, dict, and set comprehensions](p3c9.1-comprehensions.md)
-- [9.2 Generator expressions](p3c9.2-generator-expressions.md)
-- [9.3 Nested comprehensions and conditionals](p3c9.3-nested-comprehensions-and-conditionals.md)
-- [9.4 Unpacking inside comprehensions (new in 3.15)](p3c9.4-unpacking-in-comprehensions.md)
-- [9.5 `enumerate`, `zip`, `reversed`, `sorted`](p3c9.5-enumerate-zip-reversed-and-sorted.md)
-- [9.6 Iterables vs iterators](p3c9.6-iterables-and-iterators.md)
-- [9.7 `any`, `all`, `sum`, `min`, `max`, `map`, `filter`](p3c9.7-aggregation-map-and-filter.md)
+- [9.1 List, dict, and set comprehensions](p1c9.1-comprehensions.md)
+- [9.2 Generator expressions](p1c9.2-generator-expressions.md)
+- [9.3 Nested comprehensions and conditionals](p1c9.3-nested-comprehensions-and-conditionals.md)
+- [9.4 Unpacking inside comprehensions (new in 3.15)](p1c9.4-unpacking-in-comprehensions.md)
+- [9.5 `enumerate`, `zip`, `reversed`, `sorted`](p1c9.5-enumerate-zip-reversed-and-sorted.md)
+- [9.6 Iterables vs iterators](p1c9.6-iterables-and-iterators.md)
+- [9.7 `any`, `all`, `sum`, `min`, `max`, `map`, `filter`](p1c9.7-aggregation-map-and-filter.md)
 
 ### Chapter 10: Functions
 
-- [10.1 Defining and calling functions](p3c10.1-defining-and-calling-functions.md)
-- [10.2 Parameters vs arguments](p3c10.2-parameters-and-arguments.md)
-- [10.3 Argument passing: object sharing, mutation vs rebinding, and effects visible to the caller](p3c10.3-argument-passing-mutation-and-rebinding.md)
-- [10.4 Default values (and the mutable default pitfall)](p3c10.4-default-values-and-mutable-defaults.md)
-- [10.5 Keyword arguments](p3c10.5-keyword-arguments.md)
-- [10.6 Positional-only (`/`) and keyword-only (`*`) parameters](p3c10.6-positional-only-and-keyword-only-parameters.md)
-- [10.7 `*args` and `**kwargs`; unpacking positional and keyword arguments at call sites](p3c10.7-args-kwargs-and-call-unpacking.md)
-- [10.8 Return values and multiple returns](p3c10.8-return-values-and-multiple-returns.md)
-- [10.9 Docstrings](p3c10.9-function-docstrings.md)
-- [10.10 Scope: LEGB, `global`, `nonlocal`](p3c10.10-scope-global-and-nonlocal.md)
-- [10.11 Lambda functions](p3c10.11-lambda-functions.md)
-- [10.12 First-class functions](p3c10.12-first-class-functions.md)
-- [10.13 Recursion and recursion limit](p3c10.13-recursion-and-recursion-limit.md)
-- [10.14 Annotations (introduction)](p3c10.14-annotations-introduction.md)
-- [10.15 First testing exercise: check a pure function's expected result, boundary inputs, and an expected failure; briefly introduce a test runner (full treatment in Chapter 25)](p3c10.15-first-testing-exercise.md) — see [Chapter 25](#chapter-25-testing)
+- [10.1 Defining and calling functions](p1c10.1-defining-and-calling-functions.md)
+- [10.2 Parameters vs arguments](p1c10.2-parameters-and-arguments.md)
+- [10.3 Argument passing: object sharing, mutation vs rebinding, and effects visible to the caller](p1c10.3-argument-passing-mutation-and-rebinding.md)
+- [10.4 Default values (and the mutable default pitfall)](p1c10.4-default-values-and-mutable-defaults.md)
+- [10.5 Keyword arguments](p1c10.5-keyword-arguments.md)
+- [10.6 Positional-only (`/`) and keyword-only (`*`) parameters](p1c10.6-positional-only-and-keyword-only-parameters.md)
+- [10.7 `*args` and `**kwargs`; unpacking positional and keyword arguments at call sites](p1c10.7-args-kwargs-and-call-unpacking.md)
+- [10.8 Return values and multiple returns](p1c10.8-return-values-and-multiple-returns.md)
+- [10.9 Docstrings](p1c10.9-function-docstrings.md)
+- [10.10 Scope: LEGB, `global`, `nonlocal`](p1c10.10-scope-global-and-nonlocal.md)
+- [10.11 Lambda functions](p1c10.11-lambda-functions.md)
+- [10.12 First-class functions](p1c10.12-first-class-functions.md)
+- [10.13 Recursion and recursion limit](p1c10.13-recursion-and-recursion-limit.md)
+- [10.14 Annotations (introduction)](p1c10.14-annotations-introduction.md)
+- [10.15 First testing exercise: check a pure function's expected result, boundary inputs, and an expected failure; briefly introduce a test runner (full treatment in Chapter 25)](p1c10.15-first-testing-exercise.md) — see [Chapter 25](#chapter-25-testing)
 
 ### Chapter 11: Modules and Packages
 
-- [11.1 `import` forms (`import x`, `from x import y`, `as`)](p3c11.1-import-forms.md)
-- [11.2 Module search path (`sys.path`)](p3c11.2-module-search-path.md)
-- [11.3 `if __name__ == "__main__":`](p3c11.3-main-guard.md)
-- [11.4 Writing your own modules](p3c11.4-writing-modules.md)
-- [11.5 Packages and `__init__.py`](p3c11.5-packages-and-init.md)
-- [11.6 Relative vs absolute imports](p3c11.6-relative-and-absolute-imports.md)
-- [11.7 Import-time execution and side effects, module caching, circular imports, and standard-library name shadowing](p3c11.7-import-side-effects-caching-and-cycles.md)
-- [11.8 Namespace packages](p3c11.8-namespace-packages.md)
-- [11.9 Lazy imports (`lazy import`, PEP 810, new in 3.15)](p3c11.9-lazy-imports.md)
-- [11.10 Standard library overview (`dir()`, `help()`)](p3c11.10-discovering-the-standard-library.md)
+- [11.1 `import` forms (`import x`, `from x import y`, `as`)](p1c11.1-import-forms.md)
+- [11.2 Module search path (`sys.path`)](p1c11.2-module-search-path.md)
+- [11.3 `if __name__ == "__main__":`](p1c11.3-main-guard.md)
+- [11.4 Writing your own modules](p1c11.4-writing-modules.md)
+- [11.5 Packages and `__init__.py`](p1c11.5-packages-and-init.md)
+- [11.6 Relative vs absolute imports](p1c11.6-relative-and-absolute-imports.md)
+- [11.7 Import-time execution and side effects, module caching, circular imports, and standard-library name shadowing](p1c11.7-import-side-effects-caching-and-cycles.md)
+- [11.8 Namespace packages](p1c11.8-namespace-packages.md)
+- [11.9 Lazy imports (`lazy import`, PEP 810, new in 3.15)](p1c11.9-lazy-imports.md)
+- [11.10 Standard library overview (`dir()`, `help()`)](p1c11.10-discovering-the-standard-library.md)
 
 ### Chapter 12: File Handling
 
-- [12.1 `open()` and modes](p3c12.1-open-and-file-modes.md)
-- [12.2 Text vs binary](p3c12.2-text-and-binary-files.md)
-- [12.3 Context managers (`with`)](p3c12.3-with-context-managers.md)
-- [12.4 Reading and writing methods](p3c12.4-reading-and-writing-methods.md)
-- [12.5 Encodings and explicit `encoding="utf-8"`; Python 3.15's default UTF-8 mode affects text I/O, not the source-encoding rule](p3c12.5-file-encodings.md)
-- [12.6 `pathlib.Path`](p3c12.6-pathlib-overview.md)
-- [12.7 `os` and `os.path` basics](p3c12.7-os-and-os-path-overview.md)
-- [12.8 Working with CSV, JSON, and TOML (`tomllib`)](p3c12.8-csv-json-and-toml-overview.md)
-- [12.9 Temporary files](p3c12.9-temporary-files-overview.md)
+- [12.1 `open()` and modes](p1c12.1-open-and-file-modes.md)
+- [12.2 Text vs binary](p1c12.2-text-and-binary-files.md)
+- [12.3 Context managers (`with`)](p1c12.3-with-context-managers.md)
+- [12.4 Reading and writing methods](p1c12.4-reading-and-writing-methods.md)
+- [12.5 Encodings and explicit `encoding="utf-8"`; Python 3.15's default UTF-8 mode affects text I/O, not the source-encoding rule](p1c12.5-file-encodings.md)
+- [12.6 `pathlib.Path`](p1c12.6-pathlib-overview.md)
+- [12.7 `os` and `os.path` basics](p1c12.7-os-and-os-path-overview.md)
+- [12.8 Working with CSV, JSON, and TOML (`tomllib`)](p1c12.8-csv-json-and-toml-overview.md)
+- [12.9 Temporary files](p1c12.9-temporary-files-overview.md)
 
 ### Chapter 13: Errors and Exceptions
 
-- [13.1 Syntax errors vs exceptions](p3c13.1-syntax-errors-and-exceptions.md)
-- [13.2 `try` / `except` / `else` / `finally`](p3c13.2-try-except-else-finally.md)
-- [13.3 Multiple and grouped exceptions](p3c13.3-multiple-exception-handlers.md)
-- [13.4 `raise`, `raise ... from`](p3c13.4-raise-and-exception-chaining.md)
-- [13.5 Built-in exception hierarchy](p3c13.5-exception-hierarchy.md)
-- [13.6 Custom exceptions](p3c13.6-custom-exceptions.md)
-- [13.7 `assert`](p3c13.7-assert.md)
-- [13.8 Exception groups and `except*` (3.11)](p3c13.8-exception-groups-and-except-star.md)
-- [13.9 `add_note()` (3.11)](p3c13.9-exception-notes.md)
-- [13.10 Improved error messages (3.10 to 3.15)](p3c13.10-improved-error-messages.md)
-- [13.11 Reading tracebacks](p3c13.11-reading-tracebacks.md)
+- [13.1 Syntax errors vs exceptions](p1c13.1-syntax-errors-and-exceptions.md)
+- [13.2 `try` / `except` / `else` / `finally`](p1c13.2-try-except-else-finally.md)
+- [13.3 Multiple and grouped exceptions](p1c13.3-multiple-exception-handlers.md)
+- [13.4 `raise`, `raise ... from`](p1c13.4-raise-and-exception-chaining.md)
+- [13.5 Built-in exception hierarchy](p1c13.5-exception-hierarchy.md)
+- [13.6 Custom exceptions](p1c13.6-custom-exceptions.md)
+- [13.7 `assert`](p1c13.7-assert.md)
+- [13.8 Exception groups and `except*` (3.11)](p1c13.8-exception-groups-and-except-star.md)
+- [13.9 `add_note()` (3.11)](p1c13.9-exception-notes.md)
+- [13.10 Improved error messages (3.10 to 3.15)](p1c13.10-improved-error-messages.md)
+- [13.11 Reading tracebacks](p1c13.11-reading-tracebacks.md)
 
 ### Chapter 14: Debugging Basics
 
-- [14.1 Print debugging](p3c14.1-print-debugging.md)
-- [14.2 `pdb` and `breakpoint()`](p3c14.2-pdb-and-breakpoint.md)
-- [14.3 Remote attach to a running process with `pdb -p PID` (3.14)](p3c14.3-pdb-process-attach-overview.md)
-- [14.4 IDE debuggers](p3c14.4-ide-debuggers.md)
-- [14.5 `logging` introduction; see Chapter 39 for production logging](p3c14.5-logging-overview.md) — see [Chapter 39](#chapter-39-logging-observability-and-production-practices)
+- [14.1 Print debugging](p1c14.1-print-debugging.md)
+- [14.2 `pdb` and `breakpoint()`](p1c14.2-pdb-and-breakpoint.md)
+- [14.3 Remote attach to a running process with `pdb -p PID` (3.14)](p1c14.3-pdb-process-attach-overview.md)
+- [14.4 IDE debuggers](p1c14.4-ide-debuggers.md)
+- [14.5 `logging` introduction; see Chapter 39 for production logging](p1c14.5-logging-overview.md) — see [Chapter 39](#chapter-39-logging-observability-and-production-practices)
 
 ---
 
