@@ -1,2 +1,3 @@
 - [x] ISS-20261201-1618 — Correct the Python TOC and align depth, sequencing, cross-references, and version guidance with the approved review (spec: docs/specs/ISS-20261201-1618-python-toc.md). [2026-12-01 16:20]
 - [x] ISS-20261201-1625 — Number Python TOC sections, consolidate orientation into Chapter 0, and document section filenames using the approved p3 prefix (spec: docs/specs/ISS-20261201-1625-python-section-numbering.md). [2026-12-01 16:26]
+- [x] FEAT-20261201-1628 — Write and link all Part 1 Python Basics sections using the approved section filenames, with detailed language examples and concise library introductions (spec: docs/specs/FEAT-20261201-1628-python-basics.md). [2026-12-01 16:52]
