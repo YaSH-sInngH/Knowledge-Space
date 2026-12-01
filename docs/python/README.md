@@ -260,164 +260,168 @@ All 116 sections below have lesson files. Each lesson includes explanations, exa
 
 ## PART 2: Intermediate Python
 
+All 118 sections below have lesson files named with the Part 2 prefix `p2c…`. Language and software-engineering lessons develop the concepts with examples and practice; standard-library and third-party tool sections provide concise overviews.
+
+**Example verification:** available examples were checked on CPython 3.13.11 and 3.14.0. Package examples and mypy checks used the existing 3.13 environment, without installing dependencies. The 3.14 annotationlib example was run on 3.14; 3.15-only sentinel and TypeForm examples were checked against official documentation but not run. Project setup/tooling commands are labeled with their prerequisites; no public API, remote database, publication, or deployment was used for example testing.
+
 ### Chapter 15: Object-Oriented Programming
 
-- 15.1 Classes and objects
-- 15.2 `__init__`, `self`
-- 15.3 Instance vs class attributes
-- 15.4 Instance, class, and static methods
-- 15.5 Encapsulation and naming conventions (`_x`, `__x`)
-- 15.6 Properties (`@property`, setters, deleters)
-- 15.7 Inheritance, `super()`
-- 15.8 Method Resolution Order (MRO) and multiple inheritance
-- 15.9 Mixins
-- 15.10 Polymorphism and duck typing
-- 15.11 Abstract base classes (`abc`)
-- 15.12 Composition vs inheritance
-- 15.13 `__slots__`
+- [15.1 Classes and objects](p2c15.1-classes-and-objects.md)
+- [15.2 `__init__`, `self`](p2c15.2-init-and-self.md)
+- [15.3 Instance vs class attributes](p2c15.3-instance-and-class-attributes.md)
+- [15.4 Instance, class, and static methods](p2c15.4-instance-class-and-static-methods.md)
+- [15.5 Encapsulation and naming conventions (`_x`, `__x`)](p2c15.5-encapsulation-and-name-mangling.md)
+- [15.6 Properties (`@property`, setters, deleters)](p2c15.6-properties.md)
+- [15.7 Inheritance, `super()`](p2c15.7-inheritance-and-super.md)
+- [15.8 Method Resolution Order (MRO) and multiple inheritance](p2c15.8-mro-and-multiple-inheritance.md)
+- [15.9 Mixins](p2c15.9-mixins.md)
+- [15.10 Polymorphism and duck typing](p2c15.10-polymorphism-and-duck-typing.md)
+- [15.11 Abstract base classes (`abc`)](p2c15.11-abstract-base-classes-overview.md)
+- [15.12 Composition vs inheritance](p2c15.12-composition-and-inheritance.md)
+- [15.13 `__slots__`](p2c15.13-slots.md)
 
 ### Chapter 16: Special (Dunder) Methods
 
-- 16.1 `__str__` vs `__repr__`
-- 16.2 Comparison and arithmetic operators
-- 16.3 Container methods (`__len__ __getitem__ __iter__ __contains__`)
-- 16.4 `__call__`
-- 16.5 `__enter__` / `__exit__`
-- 16.6 `__hash__` and `__eq__`
-- 16.7 `__bool__`
-- 16.8 `__format__`
-- 16.9 Attribute access (`__getattr__`, `__getattribute__`, `__setattr__`)
-- 16.10 Operator overloading best practices
+- [16.1 `__str__` vs `__repr__`](p2c16.1-str-and-repr.md)
+- [16.2 Comparison and arithmetic operators](p2c16.2-comparison-and-arithmetic-methods.md)
+- [16.3 Container methods (`__len__ __getitem__ __iter__ __contains__`)](p2c16.3-container-protocols.md)
+- [16.4 `__call__`](p2c16.4-callable-objects.md)
+- [16.5 `__enter__` / `__exit__`](p2c16.5-enter-and-exit.md)
+- [16.6 `__hash__` and `__eq__`](p2c16.6-equality-and-hashing.md)
+- [16.7 `__bool__`](p2c16.7-boolean-protocol.md)
+- [16.8 `__format__`](p2c16.8-format-protocol.md)
+- [16.9 Attribute access (`__getattr__`, `__getattribute__`, `__setattr__`)](p2c16.9-attribute-access-methods.md)
+- [16.10 Operator overloading best practices](p2c16.10-operator-overloading-design.md)
 
 ### Chapter 17: Dataclasses and Modern Data Modeling
 
-- 17.1 Data-model design: identity vs value objects, invariants, validation, and mutable defaults
-- 17.2 `dataclasses` overview: generated methods, field defaults, initialization hooks, and frozen/slotted models
-- 17.3 `namedtuple` vs `NamedTuple` vs `TypedDict` vs dataclass
-- 17.4 `enum` overview: named choices and flags, with representative types and limitations
-- 17.5 `sentinel` built-in (new in 3.15)
+- [17.1 Data-model design: identity vs value objects, invariants, validation, and mutable defaults](p2c17.1-data-model-design.md)
+- [17.2 `dataclasses` overview: generated methods, field defaults, initialization hooks, and frozen/slotted models](p2c17.2-dataclasses-overview.md)
+- [17.3 `namedtuple` vs `NamedTuple` vs `TypedDict` vs dataclass](p2c17.3-record-model-comparison.md)
+- [17.4 `enum` overview: named choices and flags, with representative types and limitations](p2c17.4-enum-overview.md)
+- [17.5 `sentinel` built-in (new in 3.15)](p2c17.5-sentinel-values.md)
 
 ### Chapter 18: Iterators and Generators
 
-- 18.1 Iterator protocol (`__iter__`, `__next__`)
-- 18.2 Generator functions and `yield`
-- 18.3 `yield from`
-- 18.4 Generator `send`, `throw`, `close`
-- 18.5 Lazy evaluation and memory efficiency
-- 18.6 `itertools` overview: common iteration patterns, representative helpers, and infinite-iterator pitfalls
-- 18.7 Infinite sequences
+- [18.1 Iterator protocol (`__iter__`, `__next__`)](p2c18.1-iterator-protocol.md)
+- [18.2 Generator functions and `yield`](p2c18.2-generator-functions-and-yield.md)
+- [18.3 `yield from`](p2c18.3-yield-from.md)
+- [18.4 Generator `send`, `throw`, `close`](p2c18.4-generator-send-throw-and-close.md)
+- [18.5 Lazy evaluation and memory efficiency](p2c18.5-lazy-evaluation-and-memory.md)
+- [18.6 `itertools` overview: common iteration patterns, representative helpers, and infinite-iterator pitfalls](p2c18.6-itertools-overview.md)
+- [18.7 Infinite sequences](p2c18.7-infinite-sequences.md)
 
 ### Chapter 19: Decorators and Closures
 
-- 19.1 Closures, variable capture, late binding in loops, and ways to bind values explicitly
-- 19.2 Function decorators
-- 19.3 `functools.wraps`
-- 19.4 Decorators with arguments
-- 19.5 Class decorators
-- 19.6 Stacking decorators
-- 19.7 Decorating methods
-- 19.8 `functools` overview: caching, partial application, dispatch, and ordering helpers; see [Chapter 35](#chapter-35-performance-and-profiling) for caching trade-offs
+- [19.1 Closures, variable capture, late binding in loops, and ways to bind values explicitly](p2c19.1-closures-and-variable-capture.md)
+- [19.2 Function decorators](p2c19.2-function-decorators.md)
+- [19.3 `functools.wraps`](p2c19.3-preserving-metadata-with-wraps.md)
+- [19.4 Decorators with arguments](p2c19.4-decorators-with-arguments.md)
+- [19.5 Class decorators](p2c19.5-class-decorators.md)
+- [19.6 Stacking decorators](p2c19.6-stacking-decorators.md)
+- [19.7 Decorating methods](p2c19.7-decorating-methods.md)
+- [19.8 `functools` overview: caching, partial application, dispatch, and ordering helpers; see Chapter 35 for caching trade-offs](p2c19.8-functools-overview.md) — see [Chapter 35](#chapter-35-performance-and-profiling)
 
 ### Chapter 20: Context Managers
 
-- 20.1 `with` statement internals
-- 20.2 Class-based context managers
-- 20.3 `contextlib` overview: generator-based context managers, dynamic resource cleanup, and exception suppression
-- 20.4 Parenthesized multi-context `with` (3.10)
-- 20.5 Async context managers (introduction; full protocol and cancellation behavior in [Chapter 33](#chapter-33-asynchronous-programming-asyncio))
+- [20.1 `with` statement internals](p2c20.1-with-statement-internals.md)
+- [20.2 Class-based context managers](p2c20.2-class-based-context-managers.md)
+- [20.3 `contextlib` overview: generator-based context managers, dynamic resource cleanup, and exception suppression](p2c20.3-contextlib-overview.md)
+- [20.4 Parenthesized multi-context `with` (3.10)](p2c20.4-parenthesized-multiple-contexts.md)
+- [20.5 Async context managers (introduction; full protocol and cancellation behavior in Chapter 33)](p2c20.5-async-context-manager-introduction.md) — see [Chapter 33](#chapter-33-asynchronous-programming-asyncio)
 
 ### Chapter 21: Type Hints (Static Typing)
 
-- 21.1 Why type hints, and runtime behavior
-- 21.2 Basic annotations
-- 21.3 `typing`: `Optional`, `Union`, `Any`, `Callable`, `Literal`, `Final`, `ClassVar`, `Annotated`, `TypeAlias`
-- 21.4 Built-in generics (`list[int]`, `dict[str, int]`) and `X | Y` unions
-- 21.5 Generics, `TypeVar`, `ParamSpec`, `TypeVarTuple`
-- 21.6 Protocols (structural typing)
-- 21.7 `TypedDict`, `Required`, `NotRequired`
-- 21.8 `Self`, `override`, `TypeGuard`, `TypeIs`
-- 21.9 New generic and `type` statement syntax (3.12)
-- 21.10 `TypeForm` (3.15)
-- 21.11 Deferred evaluation of annotations (3.14) and the `annotationlib` module
-- 21.12 Type checkers: mypy and pyright (purpose, brief workflow, and links to configuration documentation)
-- 21.13 Gradual typing strategy
+- [21.1 Why type hints, and runtime behavior](p2c21.1-why-type-hints.md)
+- [21.2 Basic annotations](p2c21.2-basic-annotations.md)
+- [21.3 `typing`: `Optional`, `Union`, `Any`, `Callable`, `Literal`, `Final`, `ClassVar`, `Annotated`, `TypeAlias`](p2c21.3-typing-vocabulary.md)
+- [21.4 Built-in generics (`list[int]`, `dict[str, int]`) and `X | Y` unions](p2c21.4-built-in-generics-and-unions.md)
+- [21.5 Generics, `TypeVar`, `ParamSpec`, `TypeVarTuple`](p2c21.5-generics-typevar-paramspec-and-typevartuple.md)
+- [21.6 Protocols (structural typing)](p2c21.6-protocols.md)
+- [21.7 `TypedDict`, `Required`, `NotRequired`](p2c21.7-typeddict-required-and-notrequired.md)
+- [21.8 `Self`, `override`, `TypeGuard`, `TypeIs`](p2c21.8-self-override-and-type-narrowing.md)
+- [21.9 New generic and `type` statement syntax (3.12)](p2c21.9-modern-generics-and-type-aliases.md)
+- [21.10 `TypeForm` (3.15)](p2c21.10-typeform.md)
+- [21.11 Deferred evaluation of annotations (3.14) and the `annotationlib` module](p2c21.11-deferred-annotations-and-annotationlib.md)
+- [21.12 Type checkers: mypy and pyright (purpose, brief workflow, and links to configuration documentation)](p2c21.12-type-checker-overview.md)
+- [21.13 Gradual typing strategy](p2c21.13-gradual-typing-strategy.md)
 
 ### Chapter 22: Standard Library Essentials
 
 Treat each group as a concise guide to choosing a module. Link to the primary chapters above for concepts already covered there.
 
-- 22.1 `os`, `sys`, `pathlib`, `shutil`, `glob`, `fnmatch`
-- 22.2 `datetime`, `time`, `zoneinfo`, `calendar`
-- 22.3 `math`, `random`, `statistics`, `decimal`, `fractions`, `secrets`
-- 22.4 `collections` (`Counter defaultdict deque OrderedDict ChainMap`)
-- 22.5 `heapq`, `bisect`, `array`, `queue`
-- 22.6 `re` overview: matching and extraction use cases, a small pattern example, readability and performance limitations
-- 22.7 `json`, `csv`, `sqlite3`, `pickle` (and its security risks), `tomllib`
-- 22.8 `argparse`, `logging`, `subprocess`, `textwrap`, `string`
-- 22.9 `uuid`, `hashlib`, `hmac`, `base64`
-- 22.10 `urllib`, `http`, `socket`, `email`
-- 22.11 `zipfile`, `tarfile`, `gzip`, `bz2`, `lzma`, `compression.zstd` (3.14)
-- 22.12 `tempfile`, `io`, `struct`
-- 22.13 `graphlib`, `operator`, `copy`, `pprint`, `typing`
-- 22.14 Rich command-line interfaces (colored output in stdlib CLIs, 3.14)
+- [22.1 `os`, `sys`, `pathlib`, `shutil`, `glob`, `fnmatch`](p2c22.1-filesystem-and-process-utilities.md)
+- [22.2 `datetime`, `time`, `zoneinfo`, `calendar`](p2c22.2-dates-times-and-time-zones.md)
+- [22.3 `math`, `random`, `statistics`, `decimal`, `fractions`, `secrets`](p2c22.3-numbers-statistics-and-randomness.md)
+- [22.4 `collections` (`Counter defaultdict deque OrderedDict ChainMap`)](p2c22.4-collections-overview.md)
+- [22.5 `heapq`, `bisect`, `array`, `queue`](p2c22.5-heaps-bisection-arrays-and-queues.md)
+- [22.6 `re` overview: matching and extraction use cases, a small pattern example, readability and performance limitations](p2c22.6-regular-expressions-overview.md)
+- [22.7 `json`, `csv`, `sqlite3`, `pickle` (and its security risks), `tomllib`](p2c22.7-serialization-and-storage-overview.md)
+- [22.8 `argparse`, `logging`, `subprocess`, `textwrap`, `string`](p2c22.8-cli-logging-subprocess-and-text.md)
+- [22.9 `uuid`, `hashlib`, `hmac`, `base64`](p2c22.9-identifiers-hashes-hmac-and-base64.md)
+- [22.10 `urllib`, `http`, `socket`, `email`](p2c22.10-networking-and-email-overview.md)
+- [22.11 `zipfile`, `tarfile`, `gzip`, `bz2`, `lzma`, `compression.zstd` (3.14)](p2c22.11-archives-and-compression.md)
+- [22.12 `tempfile`, `io`, `struct`](p2c22.12-temporary-io-and-struct.md)
+- [22.13 `graphlib`, `operator`, `copy`, `pprint`, `typing`](p2c22.13-graph-operator-copy-and-inspection-helpers.md)
+- [22.14 Rich command-line interfaces (colored output in stdlib CLIs, 3.14)](p2c22.14-standard-library-cli-output.md)
 
 ### Chapter 23: Environments and Dependencies
 
-- 23.1 Why virtual environments
-- 23.2 `venv`
-- 23.3 Dependency workflows: declaring, resolving, locking, installing, and updating dependencies reproducibly
-- 23.4 `pip` overview: installation, requirements, constraints, and the limits of `freeze`
-- 23.5 `uv` overview: project environments, dependency locking, script execution, and interpreter management
-- 23.6 `pipx`
-- 23.7 `pyproject.toml` (`[project]`, `[build-system]`, `[tool.*]`)
-- 23.8 Dependency groups (PEP 735)
-- 23.9 Inline script metadata (PEP 723)
-- 23.10 Lock files (`uv.lock`, `pylock.toml`)
-- 23.11 Version specifiers
-- 23.12 PyPI
+- [23.1 Why virtual environments](p2c23.1-why-virtual-environments.md)
+- [23.2 `venv`](p2c23.2-venv-overview.md)
+- [23.3 Dependency workflows: declaring, resolving, locking, installing, and updating dependencies reproducibly](p2c23.3-dependency-workflows.md)
+- [23.4 `pip` overview: installation, requirements, constraints, and the limits of `freeze`](p2c23.4-pip-overview.md)
+- [23.5 `uv` overview: project environments, dependency locking, script execution, and interpreter management](p2c23.5-uv-overview.md)
+- [23.6 `pipx`](p2c23.6-pipx-overview.md)
+- [23.7 `pyproject.toml` (`[project]`, `[build-system]`, `[tool.*]`)](p2c23.7-pyproject-toml.md)
+- [23.8 Dependency groups (PEP 735)](p2c23.8-dependency-groups.md)
+- [23.9 Inline script metadata (PEP 723)](p2c23.9-inline-script-metadata.md)
+- [23.10 Lock files (`uv.lock`, `pylock.toml`)](p2c23.10-lock-files.md)
+- [23.11 Version specifiers](p2c23.11-version-specifiers.md)
+- [23.12 PyPI](p2c23.12-pypi-overview.md)
 
 ### Chapter 24: Code Quality Tooling
 
-- 24.1 PEP 8, PEP 257
-- 24.2 Formatters and linters (ruff, black)
-- 24.3 Static checking in the quality workflow; see [Chapter 21](#chapter-21-type-hints-static-typing)
-- 24.4 `pre-commit`
-- 24.5 Docstring conventions
-- 24.6 Code review habits
+- [24.1 PEP 8, PEP 257](p2c24.1-style-and-docstring-conventions.md)
+- [24.2 Formatters and linters (ruff, black)](p2c24.2-formatters-and-linters-overview.md)
+- [24.3 Static checking in the quality workflow; see Chapter 21](p2c24.3-static-checking-in-the-quality-workflow.md) — see [Chapter 21](#chapter-21-type-hints-static-typing)
+- [24.4 `pre-commit`](p2c24.4-pre-commit-overview.md)
+- [24.5 Docstring conventions](p2c24.5-documenting-public-contracts.md)
+- [24.6 Code review habits](p2c24.6-code-review-habits.md)
 
 ### Chapter 25: Testing
 
-- 25.1 Why test, and test types
-- 25.2 `unittest`
-- 25.3 Test design in depth: isolation, fixtures, parameterized cases, useful assertions, and maintainable test data
-- 25.4 `pytest` overview: how it supports those testing patterns, with brief examples and official documentation
-- 25.5 Mocking (`unittest.mock`, `monkeypatch`)
-- 25.6 Coverage
-- 25.7 Property-based testing (hypothesis)
-- 25.8 Test-driven development
-- 25.9 Testing exceptions, files, time, and network calls
-- 25.10 Continuous integration for tests
+- [25.1 Why test, and test types](p2c25.1-testing-purpose-and-levels.md)
+- [25.2 `unittest`](p2c25.2-unittest-overview.md)
+- [25.3 Test design in depth: isolation, fixtures, parameterized cases, useful assertions, and maintainable test data](p2c25.3-test-design.md)
+- [25.4 `pytest` overview: how it supports those testing patterns, with brief examples and official documentation](p2c25.4-pytest-overview.md)
+- [25.5 Mocking (`unittest.mock`, `monkeypatch`)](p2c25.5-mocking-boundaries.md)
+- [25.6 Coverage](p2c25.6-coverage-overview.md)
+- [25.7 Property-based testing (hypothesis)](p2c25.7-property-based-testing-overview.md)
+- [25.8 Test-driven development](p2c25.8-test-driven-development.md)
+- [25.9 Testing exceptions, files, time, and network calls](p2c25.9-testing-files-time-and-network-boundaries.md)
+- [25.10 Continuous integration for tests](p2c25.10-continuous-integration-for-tests.md)
 
 ### Chapter 26: Working with Data Formats and the Web (Intro)
 
-- 26.1 HTTP basics
-- 26.2 `requests` and `httpx`
-- 26.3 REST API consumption
-- 26.4 JSON exchange overview; see [Chapter 12](#chapter-12-file-handling) for file handling
-- 26.5 Web scraping (BeautifulSoup, ethics, `robots.txt`)
-- 26.6 Environment variables and `.env`
-- 26.7 Configuration introduction; see [Chapter 39](#chapter-39-logging-observability-and-production-practices) for validation and precedence
+- [26.1 HTTP basics](p2c26.1-http-basics.md)
+- [26.2 `requests` and `httpx`](p2c26.2-requests-and-httpx-overview.md)
+- [26.3 REST API consumption](p2c26.3-rest-api-consumption.md)
+- [26.4 JSON exchange overview; see Chapter 12 for file handling](p2c26.4-json-exchange-overview.md) — see [Chapter 12](#chapter-12-file-handling)
+- [26.5 Web scraping (BeautifulSoup, ethics, `robots.txt`)](p2c26.5-web-scraping-overview.md)
+- [26.6 Environment variables and `.env`](p2c26.6-environment-variables-and-dotenv.md)
+- [26.7 Configuration introduction; see Chapter 39 for validation and precedence](p2c26.7-configuration-introduction.md) — see [Chapter 39](#chapter-39-logging-observability-and-production-practices)
 
 ### Chapter 27: Databases
 
-- 27.1 SQL fundamentals
-- 27.2 `sqlite3`
-- 27.3 Parameterized queries and SQL injection
-- 27.4 PostgreSQL and MySQL drivers
-- 27.5 ORMs: SQLAlchemy
-- 27.6 Migrations (Alembic)
-- 27.7 Transactions
-- 27.8 NoSQL overview
+- [27.1 SQL fundamentals](p2c27.1-sql-fundamentals.md)
+- [27.2 `sqlite3`](p2c27.2-sqlite3-overview.md)
+- [27.3 Parameterized queries and SQL injection](p2c27.3-parameterized-queries.md)
+- [27.4 PostgreSQL and MySQL drivers](p2c27.4-postgresql-and-mysql-drivers.md)
+- [27.5 ORMs: SQLAlchemy](p2c27.5-sqlalchemy-overview.md)
+- [27.6 Migrations (Alembic)](p2c27.6-database-migrations-overview.md)
+- [27.7 Transactions](p2c27.7-transactions.md)
+- [27.8 NoSQL overview](p2c27.8-nosql-overview.md)
 
 ---
 
