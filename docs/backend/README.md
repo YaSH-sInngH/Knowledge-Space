@@ -179,23 +179,23 @@
 
 ### Chapter 17: Load Balancing, Proxies, and Traffic Management
 
-- Layer 4 vs Layer 7 load balancing
-- Algorithms (round robin, least connections, consistent hashing, weighted)
-- Health checks, sticky sessions, session management
-- Reverse proxy, API gateway, service mesh basics
-- CDN and edge delivery
-- Rate limiting (token bucket, leaky bucket, fixed/sliding window)
-- Throttling, backpressure, load shedding
+- [Layer 4 vs Layer 7 load balancing](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#32-layer-4-versus-layer-7-in-motion)
+- [Algorithms (round robin, least connections, consistent hashing, weighted)](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#33-algorithms-how-the-balancer-chooses)
+- [Health checks, sticky sessions, session management](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#34-health-checks-and-keeping-bad-servers-out)
+- [Reverse proxy, API gateway, service mesh basics](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#36-reverse-proxies-gateways-and-meshes-in-practice)
+- [CDN and edge delivery](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#37-cdn-and-edge-delivery)
+- [Rate limiting (token bucket, leaky bucket, fixed/sliding window)](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#38-rate-limiting-the-algorithms)
+- [Throttling, backpressure, load shedding](./p2c17-Load-Balancing-Proxies-and-Traffic-Management.md#39-throttling-backpressure-and-load-shedding)
 
 ### Chapter 18: Resilience Patterns
 
-- Timeouts, retries with exponential backoff and jitter
-- Circuit breaker, bulkhead, fallback, graceful degradation
-- Redundancy, failover, multi-AZ and multi-region design
-- Health checks, heartbeats
-- Idempotency and exactly-once illusions
-- Dead letter queues
-- Chaos and failure-mode thinking
+- [Timeouts, retries with exponential backoff and jitter](./p2c18-Resilience-Patterns.md#1-the-opening-headache-and-timeouts)
+- [Circuit breaker, bulkhead, fallback, graceful degradation](./p2c18-Resilience-Patterns.md#3-circuit-breakers-and-bulkheads)
+- [Redundancy, failover, multi-AZ and multi-region design](./p2c18-Resilience-Patterns.md#5-redundancy-failover-multi-az-and-multi-region-design)
+- [Health checks, heartbeats](./p2c18-Resilience-Patterns.md#6-health-checks-and-heartbeats)
+- [Idempotency and exactly-once illusions](./p2c18-Resilience-Patterns.md#7-idempotency-and-the-exactly-once-illusion)
+- [Dead letter queues](./p2c18-Resilience-Patterns.md#8-dead-letter-queues)
+- [Chaos and failure-mode thinking](./p2c18-Resilience-Patterns.md#9-chaos-and-failure-mode-thinking)
 
 ### Chapter 19: Large-Scale Design Case Studies
 
