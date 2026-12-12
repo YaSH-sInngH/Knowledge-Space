@@ -254,93 +254,93 @@ Metadata: baseline 0–1 · **P0** (biggest resume mismatch)
 
 - [ ] <a id="topic-3-3-1"></a> **[3.3.1](QA-3.3.1-b-tree-indexes.md#topic-3-3-1)** B-tree indexes
 - [ ] <a id="topic-3-3-2"></a> **[3.3.2](QA-3.3.2-composite-indexes-and-leftmost-prefix-behavior.md#topic-3-3-2)** Composite indexes and leftmost-prefix behavior
-- [ ] <a id="topic-3-3-3"></a> **[3.3.3](#topic-3-3-3)** Partial and covering indexes
-- [ ] <a id="topic-3-3-4"></a> **[3.3.4](#topic-3-3-4)** EXPLAIN ANALYZE
-- [ ] <a id="topic-3-3-5"></a> **[3.3.5](#topic-3-3-5)** N+1 queries: causes, detection, and fixes
-- [ ] <a id="topic-3-3-6"></a> **[3.3.6](#topic-3-3-6)** Keyset vs offset pagination
-- [ ] <a id="topic-3-3-7"></a> **[3.3.7](#topic-3-3-7)** Connection pooling
+- [ ] <a id="topic-3-3-3"></a> **[3.3.3](QA-3.3.3-partial-and-covering-indexes.md#topic-3-3-3)** Partial and covering indexes
+- [ ] <a id="topic-3-3-4"></a> **[3.3.4](QA-3.3.4-explain-analyze.md#topic-3-3-4)** EXPLAIN ANALYZE
+- [ ] <a id="topic-3-3-5"></a> **[3.3.5](QA-3.3.5-n-plus-one-queries-causes-detection-and-fixes.md#topic-3-3-5)** N+1 queries: causes, detection, and fixes
+- [ ] <a id="topic-3-3-6"></a> **[3.3.6](QA-3.3.6-keyset-vs-offset-pagination.md#topic-3-3-6)** Keyset vs offset pagination
+- [ ] <a id="topic-3-3-7"></a> **[3.3.7](QA-3.3.7-connection-pooling.md#topic-3-3-7)** Connection pooling
 
 <a id="topic-3-4"></a>
 
 ### 3.4 Transactions and concurrency
 
-- [ ] <a id="topic-3-4-1"></a> **[3.4.1](#topic-3-4-1)** ACID
-- [ ] <a id="topic-3-4-2"></a> **[3.4.2](#topic-3-4-2)** Isolation levels
-- [ ] <a id="topic-3-4-3"></a> **[3.4.3](#topic-3-4-3)** Row locks and SELECT FOR UPDATE
-- [ ] <a id="topic-3-4-4"></a> **[3.4.4](#topic-3-4-4)** Deadlocks
-- [ ] <a id="topic-3-4-5"></a> **[3.4.5](#topic-3-4-5)** Optimistic locking
-- [ ] <a id="topic-3-4-6"></a> **[3.4.6](#topic-3-4-6)** Unique constraints for race prevention
+- [ ] <a id="topic-3-4-1"></a> **[3.4.1](QA-3.4.1-acid.md#topic-3-4-1)** ACID
+- [ ] <a id="topic-3-4-2"></a> **[3.4.2](QA-3.4.2-isolation-levels.md#topic-3-4-2)** Isolation levels
+- [ ] <a id="topic-3-4-3"></a> **[3.4.3](QA-3.4.3-row-locks-and-select-for-update.md#topic-3-4-3)** Row locks and SELECT FOR UPDATE
+- [ ] <a id="topic-3-4-4"></a> **[3.4.4](QA-3.4.4-deadlocks.md#topic-3-4-4)** Deadlocks
+- [ ] <a id="topic-3-4-5"></a> **[3.4.5](QA-3.4.5-optimistic-locking.md#topic-3-4-5)** Optimistic locking
+- [ ] <a id="topic-3-4-6"></a> **[3.4.6](QA-3.4.6-unique-constraints-for-race-prevention.md#topic-3-4-6)** Unique constraints for race prevention
 
 <a id="topic-3-5"></a>
 
 ### 3.5 Schema migrations
 
-- [ ] <a id="topic-3-5-1"></a> **[3.5.1](#topic-3-5-1)** Safe add, backfill, NOT NULL, and rename operations
-- [ ] <a id="topic-3-5-2"></a> **[3.5.2](#topic-3-5-2)** Zero-downtime and phased migrations
-- [ ] <a id="topic-3-5-3"></a> **[3.5.3](#topic-3-5-3)** Defend your business-to-location-scoped migration
-- [ ] <a id="topic-3-5-4"></a> **[3.5.4](#topic-3-5-4)** Alembic and Django migration internals
+- [ ] <a id="topic-3-5-1"></a> **[3.5.1](QA-3.5.1-safe-add-backfill-not-null-and-rename-operations.md#topic-3-5-1)** Safe add, backfill, NOT NULL, and rename operations
+- [ ] <a id="topic-3-5-2"></a> **[3.5.2](QA-3.5.2-zero-downtime-and-phased-migrations.md#topic-3-5-2)** Zero-downtime and phased migrations
+- [ ] <a id="topic-3-5-3"></a> **[3.5.3](QA-3.5.3-defend-your-business-to-location-scoped-migration.md#topic-3-5-3)** Defend your business-to-location-scoped migration
+- [ ] <a id="topic-3-5-4"></a> **[3.5.4](QA-3.5.4-alembic-and-django-migration-internals.md#topic-3-5-4)** Alembic and Django migration internals
 
 <a id="topic-3-6"></a>
 
 ### 3.6 Other data stores
 
-- [ ] <a id="topic-3-6-1"></a> **[3.6.1](#topic-3-6-1)** Redis types, TTL, caching, locks, and pub/sub
-- [ ] <a id="topic-3-6-2"></a> **[3.6.2](#topic-3-6-2)** Redis vs Postgres for caching
-- [ ] <a id="topic-3-6-3"></a> **[3.6.3](#topic-3-6-3)** SQL vs NoSQL
-- [ ] <a id="topic-3-6-4"></a> **[3.6.4](#topic-3-6-4)** Supabase: what it is and is not
+- [ ] <a id="topic-3-6-1"></a> **[3.6.1](QA-3.6.1-redis-types-ttl-caching-locks-and-pubsub.md#topic-3-6-1)** Redis types, TTL, caching, locks, and pub/sub
+- [ ] <a id="topic-3-6-2"></a> **[3.6.2](QA-3.6.2-redis-vs-postgres-for-caching.md#topic-3-6-2)** Redis vs Postgres for caching
+- [ ] <a id="topic-3-6-3"></a> **[3.6.3](QA-3.6.3-sql-vs-nosql.md#topic-3-6-3)** SQL vs NoSQL
+- [ ] <a id="topic-3-6-4"></a> **[3.6.4](QA-3.6.4-supabase-what-it-is-and-is-not.md#topic-3-6-4)** Supabase: what it is and is not
 
 <a id="topic-3-7"></a>
 
 ### 3.7 Analytics SQL
 
-- [ ] <a id="topic-3-7-1"></a> **[3.7.1](#topic-3-7-1)** Deduplication with ROW_NUMBER
-- [ ] <a id="topic-3-7-2"></a> **[3.7.2](#topic-3-7-2)** Nth-highest values
-- [ ] <a id="topic-3-7-3"></a> **[3.7.3](#topic-3-7-3)** Top-N per group
-- [ ] <a id="topic-3-7-4"></a> **[3.7.4](#topic-3-7-4)** Gaps-and-islands
-- [ ] <a id="topic-3-7-5"></a> **[3.7.5](#topic-3-7-5)** Running totals
-- [ ] <a id="topic-3-7-6"></a> **[3.7.6](#topic-3-7-6)** Cohorts; connect these queries to [9](#chapter-9)
+- [ ] <a id="topic-3-7-1"></a> **[3.7.1](QA-3.7.1-deduplication-with-row-number.md#topic-3-7-1)** Deduplication with ROW_NUMBER
+- [ ] <a id="topic-3-7-2"></a> **[3.7.2](QA-3.7.2-nth-highest-values.md#topic-3-7-2)** Nth-highest values
+- [ ] <a id="topic-3-7-3"></a> **[3.7.3](QA-3.7.3-top-n-per-group.md#topic-3-7-3)** Top-N per group
+- [ ] <a id="topic-3-7-4"></a> **[3.7.4](QA-3.7.4-gaps-and-islands.md#topic-3-7-4)** Gaps-and-islands
+- [ ] <a id="topic-3-7-5"></a> **[3.7.5](QA-3.7.5-running-totals.md#topic-3-7-5)** Running totals
+- [ ] <a id="topic-3-7-6"></a> **[3.7.6](QA-3.7.6-cohorts.md#topic-3-7-6)** Cohorts; connect these queries to [9](#chapter-9)
 
 <a id="topic-3-8"></a>
 
 ### 3.8 Database internals
 
-- [ ] <a id="topic-3-8-1"></a> **[3.8.1](#topic-3-8-1)** Pages and storage layout
-- [ ] <a id="topic-3-8-2"></a> **[3.8.2](#topic-3-8-2)** B-tree behavior
-- [ ] <a id="topic-3-8-3"></a> **[3.8.3](#topic-3-8-3)** Planner statistics, selectivity, and join strategies
-- [ ] <a id="topic-3-8-4"></a> **[3.8.4](#topic-3-8-4)** MVCC snapshots
-- [ ] <a id="topic-3-8-5"></a> **[3.8.5](#topic-3-8-5)** Vacuum and bloat
-- [ ] <a id="topic-3-8-6"></a> **[3.8.6](#topic-3-8-6)** WAL and crash recovery
-- [ ] <a id="topic-3-8-7"></a> **[3.8.7](#topic-3-8-7)** Inspect actual plans and transaction interleavings
+- [ ] <a id="topic-3-8-1"></a> **[3.8.1](QA-3.8.1-pages-and-storage-layout.md#topic-3-8-1)** Pages and storage layout
+- [ ] <a id="topic-3-8-2"></a> **[3.8.2](QA-3.8.2-b-tree-behavior.md#topic-3-8-2)** B-tree behavior
+- [ ] <a id="topic-3-8-3"></a> **[3.8.3](QA-3.8.3-planner-statistics-selectivity-and-join-strategies.md#topic-3-8-3)** Planner statistics, selectivity, and join strategies
+- [ ] <a id="topic-3-8-4"></a> **[3.8.4](QA-3.8.4-mvcc-snapshots.md#topic-3-8-4)** MVCC snapshots
+- [ ] <a id="topic-3-8-5"></a> **[3.8.5](QA-3.8.5-vacuum-and-bloat.md#topic-3-8-5)** Vacuum and bloat
+- [ ] <a id="topic-3-8-6"></a> **[3.8.6](QA-3.8.6-wal-and-crash-recovery.md#topic-3-8-6)** WAL and crash recovery
+- [ ] <a id="topic-3-8-7"></a> **[3.8.7](QA-3.8.7-inspect-actual-plans-and-transaction-interleavings.md#topic-3-8-7)** Inspect actual plans and transaction interleavings
 
 <a id="topic-3-9"></a>
 
 ### 3.9 Replication and recovery
 
-- [ ] <a id="topic-3-9-1"></a> **[3.9.1](#topic-3-9-1)** Synchronous vs asynchronous replication
-- [ ] <a id="topic-3-9-2"></a> **[3.9.2](#topic-3-9-2)** Replication lag and read-after-write expectations
-- [ ] <a id="topic-3-9-3"></a> **[3.9.3](#topic-3-9-3)** Failover
-- [ ] <a id="topic-3-9-4"></a> **[3.9.4](#topic-3-9-4)** Backups and point-in-time recovery
-- [ ] <a id="topic-3-9-5"></a> **[3.9.5](#topic-3-9-5)** Replication vs a recoverable backup
+- [ ] <a id="topic-3-9-1"></a> **[3.9.1](QA-3.9.1-synchronous-vs-asynchronous-replication.md#topic-3-9-1)** Synchronous vs asynchronous replication
+- [ ] <a id="topic-3-9-2"></a> **[3.9.2](QA-3.9.2-replication-lag-and-read-after-write-expectations.md#topic-3-9-2)** Replication lag and read-after-write expectations
+- [ ] <a id="topic-3-9-3"></a> **[3.9.3](QA-3.9.3-failover.md#topic-3-9-3)** Failover
+- [ ] <a id="topic-3-9-4"></a> **[3.9.4](QA-3.9.4-backups-and-point-in-time-recovery.md#topic-3-9-4)** Backups and point-in-time recovery
+- [ ] <a id="topic-3-9-5"></a> **[3.9.5](QA-3.9.5-replication-vs-a-recoverable-backup.md#topic-3-9-5)** Replication vs a recoverable backup
 
 <a id="topic-3-10"></a>
 
 ### 3.10 Partitioning and scale
 
-- [ ] <a id="topic-3-10-1"></a> **[3.10.1](#topic-3-10-1)** Partition pruning
-- [ ] <a id="topic-3-10-2"></a> **[3.10.2](#topic-3-10-2)** Hot partitions and shard-key choice
-- [ ] <a id="topic-3-10-3"></a> **[3.10.3](#topic-3-10-3)** Cross-shard operations
-- [ ] <a id="topic-3-10-4"></a> **[3.10.4](#topic-3-10-4)** Rebalancing
-- [ ] <a id="topic-3-10-5"></a> **[3.10.5](#topic-3-10-5)** Connection budgets across API and worker replicas
+- [ ] <a id="topic-3-10-1"></a> **[3.10.1](QA-3.10.1-partition-pruning.md#topic-3-10-1)** Partition pruning
+- [ ] <a id="topic-3-10-2"></a> **[3.10.2](QA-3.10.2-hot-partitions-and-shard-key-choice.md#topic-3-10-2)** Hot partitions and shard-key choice
+- [ ] <a id="topic-3-10-3"></a> **[3.10.3](QA-3.10.3-cross-shard-operations.md#topic-3-10-3)** Cross-shard operations
+- [ ] <a id="topic-3-10-4"></a> **[3.10.4](QA-3.10.4-rebalancing.md#topic-3-10-4)** Rebalancing
+- [ ] <a id="topic-3-10-5"></a> **[3.10.5](QA-3.10.5-connection-budgets-across-api-and-worker-replicas.md#topic-3-10-5)** Connection budgets across API and worker replicas
 
 <a id="topic-3-11"></a>
 
 ### 3.11 Drills
 
-- [ ] <a id="topic-3-11-1"></a> **[3.11.1](#topic-3-11-1)** reproduce a lost-update or write-skew case
-- [ ] <a id="topic-3-11-2"></a> **[3.11.2](#topic-3-11-2)** compare isolation/locking fixes
-- [ ] <a id="topic-3-11-3"></a> **[3.11.3](#topic-3-11-3)** optimize a query on realistically sized/skewed data
-- [ ] <a id="topic-3-11-4"></a> **[3.11.4](#topic-3-11-4)** rehearse a backfill under writes
-- [ ] <a id="topic-3-11-5"></a> **[3.11.5](#topic-3-11-5)** restore a backup and verify business invariants
+- [ ] <a id="topic-3-11-1"></a> **[3.11.1](QA-3.11.1-reproduce-a-lost-update-or-write-skew-case.md#topic-3-11-1)** reproduce a lost-update or write-skew case
+- [ ] <a id="topic-3-11-2"></a> **[3.11.2](QA-3.11.2-compare-isolation-and-locking-fixes.md#topic-3-11-2)** compare isolation/locking fixes
+- [ ] <a id="topic-3-11-3"></a> **[3.11.3](QA-3.11.3-optimize-a-query-on-realistically-sized-and-skewed-data.md#topic-3-11-3)** optimize a query on realistically sized/skewed data
+- [ ] <a id="topic-3-11-4"></a> **[3.11.4](QA-3.11.4-rehearse-a-backfill-under-writes.md#topic-3-11-4)** rehearse a backfill under writes
+- [ ] <a id="topic-3-11-5"></a> **[3.11.5](QA-3.11.5-restore-a-backup-and-verify-business-invariants.md#topic-3-11-5)** restore a backup and verify business invariants
 
 <a id="chapter-4"></a>
 
@@ -352,19 +352,19 @@ Metadata: baseline 2 (practical) · **P1**
 
 ### 4.1 HTTP, REST and networking
 
-- [ ] <a id="topic-4-1-1"></a> **[4.1.1](#topic-4-1-1)** HTTP methods and status codes
-- [ ] <a id="topic-4-1-2"></a> **[4.1.2](#topic-4-1-2)** HTTP idempotency
-- [ ] <a id="topic-4-1-3"></a> **[4.1.3](#topic-4-1-3)** Headers and CORS
-- [ ] <a id="topic-4-1-4"></a> **[4.1.4](#topic-4-1-4)** API versioning, pagination, and errors
-- [ ] <a id="topic-4-1-5"></a> **[4.1.5](#topic-4-1-5)** REST vs GraphQL vs gRPC
-- [ ] <a id="topic-4-1-6"></a> **[4.1.6](#topic-4-1-6)** TCP, DNS, and TLS basics
-- [ ] <a id="topic-4-1-7"></a> **[4.1.7](#topic-4-1-7)** HTTP/1.1 vs HTTP/2
+- [ ] <a id="topic-4-1-1"></a> **[4.1.1](QA-4.1.1-http-methods-and-status-codes.md#topic-4-1-1)** HTTP methods and status codes
+- [ ] <a id="topic-4-1-2"></a> **[4.1.2](QA-4.1.2-http-idempotency.md#topic-4-1-2)** HTTP idempotency
+- [ ] <a id="topic-4-1-3"></a> **[4.1.3](QA-4.1.3-headers-and-cors.md#topic-4-1-3)** Headers and CORS
+- [ ] <a id="topic-4-1-4"></a> **[4.1.4](QA-4.1.4-api-versioning-pagination-and-errors.md#topic-4-1-4)** API versioning, pagination, and errors
+- [ ] <a id="topic-4-1-5"></a> **[4.1.5](QA-4.1.5-rest-vs-graphql-vs-grpc.md#topic-4-1-5)** REST vs GraphQL vs gRPC
+- [ ] <a id="topic-4-1-6"></a> **[4.1.6](QA-4.1.6-tcp-dns-and-tls-basics.md#topic-4-1-6)** TCP, DNS, and TLS basics
+- [ ] <a id="topic-4-1-7"></a> **[4.1.7](QA-4.1.7-http-1-1-vs-http-2.md#topic-4-1-7)** HTTP/1.1 vs HTTP/2
 
 <a id="topic-4-2"></a>
 
 ### 4.2 Backend frameworks and servers
 
-- [ ] <a id="topic-4-2-1"></a> **[4.2.1](#topic-4-2-1)** FastAPI dependency injection (DI)
+- [ ] <a id="topic-4-2-1"></a> **[4.2.1](QA-4.2.1-fastapi-dependency-injection.md#topic-4-2-1)** FastAPI dependency injection (DI)
 - [ ] <a id="topic-4-2-2"></a> **[4.2.2](#topic-4-2-2)** FastAPI Pydantic integration
 - [ ] <a id="topic-4-2-3"></a> **[4.2.3](#topic-4-2-3)** FastAPI lifespan and middleware
 - [ ] <a id="topic-4-2-4"></a> **[4.2.4](#topic-4-2-4)** FastAPI background tasks vs Celery

@@ -62,35 +62,51 @@ Nothing was cut for being "too advanced" or "too easy." Chapter contents follow 
   - [1.11.3 Documents for the tools: Cargo Book, rustc Book, rustdoc Book](QA-1.11.3-tool-manuals.md)
   - [1.11.4 Documents for going deeper: Rustonomicon, Async Book, Embedded Book, Performance Book, API Guidelines, Unstable Book](QA-1.11.4-deep-dive-guides.md)
 
-### Chapter 2: Prerequisites: The Computer Under Your Code
+### [Chapter 2: Prerequisites: The Computer Under Your Code](QA-2-prerequisites-the-computer-under-your-code.md)
 
 *Anchor: language-agnostic groundwork this roadmap adds, because ownership makes no sense without it.*
 
-- 2.1 Memory: stack vs heap, addresses, pointers, alignment
-- 2.2 Value vs reference; copying vs sharing
-- 2.3 Text: bytes, ASCII, Unicode, UTF-8
-- 2.4 Processes, threads, blocking vs non-blocking I/O
-- 2.5 Compiling vs interpreting; ahead-of-time compilation; linking (static vs dynamic)
-- 2.6 Target platforms and target triples
-- 2.7 The terminal: paths, environment variables, exit codes, stdin / stdout / stderr
-- 2.8 Version control basics with Git (Cargo fetches dependencies from Git hosts too)
-- 2.9 How to learn Rust: read errors slowly, type the code, let the compiler teach
+- [2.1 Memory: stack vs heap, addresses, pointers, alignment](QA-2.1-memory-stack-vs-heap-addresses-pointers-alignment.md)
+  - [2.1.1 Bytes, addresses, and pointers](QA-2.1.1-bytes-addresses-and-pointers.md)
+  - [2.1.2 The stack and the heap](QA-2.1.2-the-stack-and-the-heap.md)
+  - [2.1.3 Alignment and padding](QA-2.1.3-alignment-and-padding.md)
+- [2.2 Value vs reference; copying vs sharing](QA-2.2-value-vs-reference-copying-vs-sharing.md)
+- [2.3 Text: bytes, ASCII, Unicode, UTF-8](QA-2.3-text-bytes-ascii-unicode-utf-8.md)
+  - [2.3.1 Bytes, ASCII, and the encoding problem](QA-2.3.1-bytes-ascii-and-the-encoding-problem.md)
+  - [2.3.2 Unicode: code points, characters, and encoding forms](QA-2.3.2-unicode-code-points-and-encoding-forms.md)
+  - [2.3.3 UTF-8, byte by byte](QA-2.3.3-utf-8-byte-by-byte.md)
+  - [2.3.4 Strings in Python and Rust: length, indexing, truncation](QA-2.3.4-strings-in-python-and-rust-length-indexing-truncation.md)
+- [2.4 Processes, threads, blocking vs non-blocking I/O](QA-2.4-processes-threads-blocking-vs-non-blocking-io.md)
+  - [2.4.1 Processes and threads](QA-2.4.1-processes-and-threads.md)
+  - [2.4.2 Blocking I/O and the cost of waiting](QA-2.4.2-blocking-io-and-the-cost-of-waiting.md)
+  - [2.4.3 Non-blocking I/O and readiness](QA-2.4.3-non-blocking-io-and-readiness.md)
+- [2.5 Compiling vs interpreting; ahead-of-time compilation; linking (static vs dynamic)](QA-2.5-compiling-vs-interpreting-linking.md)
+  - [2.5.1 Interpreting and compiling: from source to instructions](QA-2.5.1-interpreting-and-compiling.md)
+  - [2.5.2 Linking: static and dynamic](QA-2.5.2-linking-static-and-dynamic.md)
+- [2.6 Target platforms and target triples](QA-2.6-target-platforms-and-target-triples.md)
+- [2.7 The terminal: paths, environment variables, exit codes, stdin / stdout / stderr](QA-2.7-the-terminal-paths-environment-exit-codes-streams.md)
+  - [2.7.1 Paths, arguments, and environment variables](QA-2.7.1-paths-arguments-and-environment-variables.md)
+  - [2.7.2 Standard streams and exit codes](QA-2.7.2-standard-streams-and-exit-codes.md)
+- [2.8 Version control basics with Git (Cargo fetches dependencies from Git hosts too)](QA-2.8-version-control-basics-with-git.md)
+  - [2.8.1 Git, part one: snapshots, the index, and history](QA-2.8.1-git-commits-the-index-and-history.md)
+  - [2.8.2 Git, part two: branches, merging, remotes, and Cargo](QA-2.8.2-git-branches-merging-remotes-and-cargo.md)
+- [2.9 How to learn Rust: read errors slowly, type the code, let the compiler teach](QA-2.9-how-to-learn-rust.md)
 
-### Chapter 3: Installing the Toolchain
+### [Chapter 3: Installing the Toolchain](QA-3-installing-the-toolchain.md)
 
 *Anchor: The Rust Programming Language, 1.1 Installation; rustc Book, Platform Support and Targets; Cargo Book, 1.1 Installation.*
 
-- 3.1 `rustup`: the recommended installer and toolchain manager
-- 3.2 Installing on Linux, macOS, Windows; the linker / C toolchain requirement
-- 3.3 `rustup update stable`; switching channels with `rustup default beta` / `nightly`
-- 3.4 Updating, uninstalling, troubleshooting
-- 3.5 Components: `rustc`, `cargo`, `rustfmt`, `clippy`, `rust-analyzer`, `rust-src`, Miri
-- 3.6 Local documentation: `rustup doc`, `rustup doc --book`
-- 3.7 Targets and cross-compilation; built-in vs custom targets
-- 3.8 Platform tiers and the target tier policy
-- 3.9 Pinning a project's toolchain with `rust-toolchain.toml`
-- 3.10 Minimum supported Rust version (`rust-version` in `Cargo.toml`)
-- 3.11 Editors: VS Code with rust-analyzer, other rust-analyzer-capable editors; the Rust Playground
+- [3.1 `rustup`: the recommended installer and toolchain manager](QA-3.1-rustup-the-installer-and-toolchain-manager.md)
+- [3.2 Installing on Linux, macOS, Windows; the linker / C toolchain requirement](QA-3.2-installing-on-linux-macos-windows-and-the-linker.md)
+- [3.3 `rustup update stable`; switching channels with `rustup default beta` / `nightly`](QA-3.3-updating-and-switching-channels.md)
+- [3.4 Updating, uninstalling, troubleshooting](QA-3.4-updating-uninstalling-and-troubleshooting.md)
+- [3.5 Components: `rustc`, `cargo`, `rustfmt`, `clippy`, `rust-analyzer`, `rust-src`, Miri](QA-3.5-components.md)
+- [3.6 Local documentation: `rustup doc`, `rustup doc --book`](QA-3.6-local-documentation.md)
+- [3.7 Targets and cross-compilation; built-in vs custom targets](QA-3.7-targets-and-cross-compilation.md)
+- [3.8 Platform tiers and the target tier policy](QA-3.8-platform-tiers-and-the-target-tier-policy.md)
+- [3.9 Pinning a project's toolchain with `rust-toolchain.toml`](QA-3.9-pinning-a-toolchain-with-rust-toolchain-toml.md)
+- [3.10 Minimum supported Rust version (`rust-version` in `Cargo.toml`)](QA-3.10-minimum-supported-rust-version.md)
+- [3.11 Editors: VS Code with rust-analyzer, other rust-analyzer-capable editors; the Rust Playground](QA-3.11-editors-rust-analyzer-and-the-playground.md)
 
 ### Chapter 4: Hello, World! and Hello, Cargo!
 
@@ -1337,3 +1353,314 @@ Nothing was cut for being "too advanced" or "too easy." Chapter contents follow 
 - 91.12 Counting alternatives: how the ecosystem splits among popular choices in each category
 
 ---
+
+## PART 12: The Compiler, Language Evolution, and Editions
+
+*Level: Expert. Goal: understand how `rustc` turns source into machine code, how a language feature travels from idea to stable, and how editions let the language change without breaking code.*
+
+### Chapter 92: How `rustc` Works
+
+*Anchor: Rust Compiler Development Guide, Overview of the compiler; Queries; Syntax and the AST; The HIR; The MIR; Monomorphization; Code generation; Libraries and metadata.*
+
+- 92.1 The pipeline from source to machine code, stage by stage (builds on 2.5.1)
+- 92.2 Queries: demand-driven compilation, and why incremental builds work
+- 92.3 Syntax and the AST: lexing and parsing
+- 92.4 The HIR and THIR: desugaring and the typed form
+- 92.5 Type checking: inference, trait solving, coherence, and variance at an overview level
+- 92.6 The MIR: construction, the borrow checker, drop elaboration, and MIR optimizations
+- 92.7 Monomorphization, lowering MIR, and code generation through LLVM
+- 92.8 Libraries and metadata: what an `rlib` contains and how `rustc` finds it (builds on 2.5.2)
+- 92.9 Inspecting the stages yourself: `--emit` options and nightly-only `-Z` flags
+- 92.10 How diagnostics and lints are produced, and where an error code comes from
+
+### Chapter 93: How the Language Changes
+
+*Anchor: Rust Compiler Development Guide, Stability guarantees; Stability attributes; Stabilizing language features; Feature gates; Procedures for breaking changes; Walkthrough: a new language feature, from design to stabilization; The Unstable Book.*
+
+- 93.1 What the stability guarantee covers and what counts as a breaking change (builds on 1.5)
+- 93.2 Stability attributes in the standard library: `#[stable]`, `#[unstable]`, and the version a method arrived
+- 93.3 Feature gates: how nightly lets you try unfinished features (builds on 1.6)
+- 93.4 Stabilization: the report, the final comment period, and the pull request
+- 93.5 Procedures for breaking changes, and checking the ecosystem with Crater
+- 93.6 Following one feature from design to stabilization end to end
+- 93.7 Reading the Unstable Book and tracking issues for a feature you want
+
+### Chapter 94: Editions in Depth
+
+*Anchor: The Rust Edition Guide (What are editions?; Rust 2015, 2018, 2021, 2024); Rust Compiler Development Guide, Editions.*
+
+- 94.1 What an edition can and cannot change (builds on 1.8 and 1.9)
+- 94.2 Rust 2018: the path and module system, new keywords, Cargo changes
+- 94.3 Rust 2021: prelude additions, the default resolver, `IntoIterator` for arrays, disjoint closure captures, reserved syntax
+- 94.4 Rust 2024: language, standard library, Cargo, rustdoc, and rustfmt changes
+- 94.5 Migrating with `cargo fix --edition` and the lints that guide it
+- 94.6 Advanced migrations: macros, mixed-edition workspaces, and manual fixes
+- 94.7 How an edition-dependent behavior is implemented inside the compiler
+- 94.8 A migration plan for a large workspace
+
+### Chapter 95: Language Features Still Maturing
+
+*Anchor: The Unstable Book; Rust Compiler Development Guide (Opaque types and type alias impl trait; Const traits and const condition checking; Trait solving); Rust Project Goals; Edition Guide, Rust 2024 (`gen` keyword).*
+
+- 95.1 Type alias `impl Trait` and opaque types
+- 95.2 Return type notation for async functions in traits
+- 95.3 Const traits and const condition checking
+- 95.4 The next-generation trait solver
+- 95.5 The borrow checker's future: Polonius
+- 95.6 Generators and the reserved `gen` keyword
+- 95.7 How to follow what is in flight: tracking issues and the project goals
+- 95.8 A rule for this roadmap: every page on an unfinished feature names the date it was checked
+
+---
+
+## PART 13: Performance
+
+*Level: Advanced to Expert. Goal: make Rust programs fast by measuring first, configuring the build, and then changing code where the measurements point.*
+
+### Chapter 96: Measuring Before Optimizing
+
+*Anchor: The Rust Performance Book, Benchmarking; Profiling; Linting; Machine Code.*
+
+- 96.1 Why measure first, and what a trustworthy number needs (builds on 1.3)
+- 96.2 Benchmarking: `criterion` and `divan` (builds on 91.10), and noise
+- 96.3 Profilers, debug info, frame pointers, and symbol demangling
+- 96.4 Reading machine code to see what the compiler did (builds on 2.5.1)
+- 96.5 Performance-minded linting with Clippy, including disallowing types
+- 96.6 Setting up a repeatable measurement for a real service
+
+### Chapter 97: Build Configuration
+
+*Anchor: The Rust Performance Book, Build Configuration; Cargo Book, Profiles.*
+
+- 97.1 Release builds and what `opt-level` changes (builds on 1.3)
+- 97.2 Maximizing runtime speed: codegen units, link-time optimization, alternative allocators, CPU-specific instructions, profile-guided optimization
+- 97.3 Minimizing binary size: optimization level, abort on panic, stripping symbols
+- 97.4 Minimizing compile times: faster linking, disabling debug info, the experimental parallel front end, the Cranelift back end
+- 97.5 Custom Cargo profiles for different jobs
+- 97.6 Static vs dynamic linking and target CPU choices in a build (builds on 2.5.2 and 2.6)
+
+### Chapter 98: Memory and Allocation
+
+*Anchor: The Rust Performance Book, Heap Allocations; Type Sizes; Standard Library Types; Wrapper Types.*
+
+- 98.1 Finding heap allocations with profiling (builds on 2.1.2)
+- 98.2 `Box`, `Rc`/`Arc`, `Vec` growth, short and long vectors, `String`, and hash tables
+- 98.3 Avoiding `clone` and `to_owned`; `Cow`; reusing collections
+- 98.4 Type sizes: measuring them, field ordering, smaller enums and integers, boxed slices (builds on 2.1.3)
+- 98.5 Standard library types: `Vec`, `Option` and `Result`, `Rc`/`Arc`, `Mutex`, `RwLock`, `Condvar`, `Once`
+- 98.6 Wrapper types and their costs
+- 98.7 Using an alternative allocator, and avoiding regressions with tests
+
+### Chapter 99: Code-Level Performance
+
+*Anchor: The Rust Performance Book, Inlining; Hashing; Iterators; Bounds Checks; I/O; Logging and Debugging.*
+
+- 99.1 Inlining: simple cases, harder cases, outlining
+- 99.2 Hashing: alternative hashers and byte-wise hashing
+- 99.3 Iterators: `collect` and `extend`, chaining, chunks, `copied`
+- 99.4 Bounds checks and how to avoid paying for them safely
+- 99.5 I/O: locking, buffering, reading lines, reading raw bytes (builds on 2.7.2)
+- 99.6 The cost of logging and debugging code in hot paths
+
+### Chapter 100: Parallelism, Compile Times, and General Tips
+
+*Anchor: The Rust Performance Book, Parallelism; Compile Times; General Tips; Rust Compiler Development Guide, Profiling the compiler.*
+
+- 100.1 Where parallelism helps and where it does not (builds on 2.4)
+- 100.2 Data parallelism in practice (builds on 46)
+- 100.3 Compile-time cost: visualization, macros, and LLVM IR size
+- 100.4 General tips and a performance review checklist
+- 100.5 A worked case: speeding up a Python-facing hot loop and proving the gain
+
+---
+
+## PART 14: Domains
+
+*Level: Applied. Goal: use Rust where it is strongest for a Python backend and GenAI engineer: command-line tools, Python extensions, model inference, the browser, small devices, and services.*
+
+### Chapter 101: Command-Line Applications
+
+*Anchor: Command Line Applications in Rust (the CLI book): tutorial and in-depth topics.*
+
+- 101.1 Project setup and parsing arguments (builds on 2.7.1)
+- 101.2 A first implementation and nicer error reporting
+- 101.3 Output for humans and machines (builds on 2.7.2)
+- 101.4 Testing a command-line tool
+- 101.5 Packaging and distributing a Rust tool
+- 101.6 Signal handling, config files, and exit codes
+- 101.7 Communicating with humans and with machines; rendering documentation for a CLI
+
+### Chapter 102: Python Interoperability with PyO3 and maturin
+
+*Anchor: The PyO3 user guide; The maturin user guide.*
+
+- 102.1 Why replace a hot loop in a Python service with Rust (the story of section 1.1, done safely)
+- 102.2 Getting started: a native Python module written in Rust
+- 102.3 Wrapping Rust code for use from Python: functions, classes, errors
+- 102.4 Converting between Python and Rust types; strings and bytes (builds on 2.3)
+- 102.5 Using Python code from Rust and embedding Python in a Rust binary
+- 102.6 Building and publishing wheels with maturin
+- 102.7 The GIL, threads, and releasing the lock for long computations (builds on 2.4.1)
+- 102.8 Testing, benchmarking, and debugging an extension module
+
+### Chapter 103: Machine Learning and GenAI Workloads in Rust
+
+*Anchor: The Candle documentation; the PyO3 user guide; Tokio tutorial.*
+
+- 103.1 Where Rust fits next to Python in an inference stack
+- 103.2 Candle: tensors with a PyTorch-like API, CPU and GPU backends
+- 103.3 Loading and running a language model with Candle
+- 103.4 Serving model calls from an async Rust service
+- 103.5 Tokenization, batching, and streaming responses as an engineering problem
+- 103.6 Calling a Rust component from a Python training or evaluation pipeline
+- 103.7 Measuring an inference path: latency, throughput, memory (builds on Part 13)
+
+### Chapter 104: WebAssembly
+
+*Anchor: Rust and WebAssembly book (Background and concepts; tutorial; reference).*
+
+- 104.1 What WebAssembly is and why Rust targets it (builds on 2.6)
+- 104.2 Setup, building a module, and JavaScript interoperation
+- 104.3 Implementing and testing the Game of Life tutorial
+- 104.4 Debugging and time profiling
+- 104.5 Shrinking `.wasm` size
+- 104.6 Which crates work off the shelf, and adding WebAssembly support to a crate
+- 104.7 Publishing to npm and deploying to production
+
+### Chapter 105: Embedded Rust and `no_std`
+
+*Anchor: The Embedded Rust Book.*
+
+- 105.1 Hardware background, `no_std`, and tooling
+- 105.2 Getting started in an emulator: memory-mapped registers, semihosting, panicking
+- 105.3 Exceptions and interrupts
+- 105.4 Peripherals and the borrow checker; singletons
+- 105.5 Static guarantees: typestate programming and peripherals as state machines
+- 105.6 Portability, concurrency, and collections without an allocator
+- 105.7 Design patterns for hardware abstraction layers
+- 105.8 Tips for embedded C developers, and interoperability with C
+
+### Chapter 106: Web Services and Data Backends
+
+*Anchor: Tokio tutorial; this roadmap's Chapters 54 to 56 and 91.*
+
+- 106.1 Translating a Python backend's shape: routes, handlers, middleware, configuration
+- 106.2 An HTTP service with `axum` and `tokio`
+- 106.3 Database access with `sqlx` and migrations
+- 106.4 Errors, logging, and tracing across async boundaries
+- 106.5 Shared state, connection pools, and backpressure
+- 106.6 Testing a service end to end
+- 106.7 Packaging and running a Rust service: static or dynamic linking, targets, containers (builds on 2.5 and 2.6)
+
+---
+
+## PART 15: Capstone Projects
+
+*Level: Synthesis. Goal: combine earlier chapters into complete, tested programs, each beginning from the ingest service of Chapter 1.*
+
+### Chapter 107: Capstone 1, the Ingest Service in Rust
+
+*Anchor: Chapters 54 to 56, 91, 106.*
+
+- 107.1 Requirements: header routing, backend forwarding, limits, and failure behavior
+- 107.2 Design: crates, modules, and the data model
+- 107.3 The HTTP layer and the forwarding client
+- 107.4 Persistence and configuration
+- 107.5 Observability: logging, metrics, and tracing
+- 107.6 Testing strategy and load testing
+- 107.7 Review against the Chapter 1 goals: safety, speed, concurrency
+
+### Chapter 108: Capstone 2, Replacing the Python Hot Loop
+
+*Anchor: Chapters 102 and 96 to 100.*
+
+- 108.1 The Python baseline and its profile
+- 108.2 The Rust implementation behind a PyO3 module
+- 108.3 Correctness: matching the Python behavior, including text and errors
+- 108.4 Measuring the gain honestly
+- 108.5 Packaging and shipping wheels
+
+### Chapter 109: Capstone 3, a Production Command-Line Validator
+
+*Anchor: Chapters 101 and 33.*
+
+- 109.1 Requirements and exit-code contract
+- 109.2 Parsing, streaming input, and streaming output
+- 109.3 Errors a user can act on
+- 109.4 Tests, packaging, and release
+
+### Chapter 110: Capstone 4, an Async Worker Pipeline
+
+*Anchor: Chapters 40 to 56.*
+
+- 110.1 Requirements: a queue, workers, retries, and shutdown
+- 110.2 Channels and task design
+- 110.3 Backpressure and cancellation
+- 110.4 Failure injection and tests
+- 110.5 Comparing the thread-based and async designs by measurement (builds on 2.4)
+
+### Chapter 111: Capstone 5, a Model-Serving Component
+
+*Anchor: Chapters 103 and 106.*
+
+- 111.1 Requirements: loading a model, batching requests, streaming tokens
+- 111.2 The inference core and its interface
+- 111.3 The service around it
+- 111.4 Evaluation harness driven from Python
+- 111.5 Performance report and trade-offs
+
+---
+
+## PART 16: Question Banks
+
+*Level: Review. Goal: check understanding with questions grouped by difficulty, each answered in the roadmap's teaching voice and tied to the chapter that teaches it.*
+
+### Chapter 112: Question Bank, Basic (100 Questions)
+
+*Anchor: Chapters 1 to 21.*
+
+- 112.1 Background and tooling (10)
+- 112.2 Variables, types, and control flow (15)
+- 112.3 Ownership and borrowing (20)
+- 112.4 Structs, enums, and pattern matching (20)
+- 112.5 Modules, collections, and strings (20)
+- 112.6 Reading compiler errors (15)
+
+### Chapter 113: Question Bank, Medium (100 Questions)
+
+*Anchor: Chapters 22 to 46.*
+
+- 113.1 Errors and generics (20)
+- 113.2 Traits and lifetimes (20)
+- 113.3 Closures and iterators (20)
+- 113.4 Testing and documentation (10)
+- 113.5 Smart pointers and interior mutability (15)
+- 113.6 Threads and message passing (15)
+
+### Chapter 114: Question Bank, Advanced (100 Questions)
+
+*Anchor: Chapters 47 to 91.*
+
+- 114.1 Async Rust and runtimes (25)
+- 114.2 Trait objects and design patterns (15)
+- 114.3 Advanced traits and types (20)
+- 114.4 Macros and unsafe code (20)
+- 114.5 Cargo, workspaces, and the ecosystem (20)
+
+### Chapter 115: Question Bank, Complex and Thinking (100 Questions)
+
+*Anchor: Parts 5 to 14.*
+
+- 115.1 Reasoning about ownership, lifetimes, and soundness (25)
+- 115.2 Performance diagnosis (25)
+- 115.3 Concurrency and async failure scenarios (25)
+- 115.4 System design with Rust components (25)
+
+### Chapter 116: Question Bank, Famous Interview Questions (100 Questions)
+
+*Anchor: the whole roadmap.*
+
+- 116.1 Rust language questions asked in interviews (40)
+- 116.2 Rust versus Python and Go, with trade-offs (20)
+- 116.3 Systems and concurrency questions (20)
+- 116.4 Coding exercises with worked solutions (20)

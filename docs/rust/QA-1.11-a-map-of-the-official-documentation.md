@@ -4,7 +4,7 @@ By the end of its first month with Rust, the ingest team has a wiki page titled 
 
 The documents are all good. The trouble is that they were written to answer different kinds of questions, and nobody has said which kind each one is for. This section supplies that map. It is the last section of the chapter, and it differs from the rest in one way: it is too large for one page without compressing it, which the rules of this roadmap forbid, so it is split. This page gives the map and the method for using it, and four sub-pages go into each group of documents with questions of their own and experiments to run.
 
-## 1.11.1 to 1.11.4: the four groups
+## The four groups
 
 Sorting the documents by the shape of the question they answer gives four groups, and the sub-pages follow them.
 
@@ -17,7 +17,7 @@ Sorting the documents by the shape of the question they answer gives four groups
 
 The roadmap's original list named thirteen documents. The map adds three that the Rust website's own Learn page includes: Rustlings, the compiler error index and the Unstable Book. They sit with the group whose question they answer.
 
-## 1.11.2 Questions the documents share
+## Questions the documents share
 
 Before the groups, a few facts that hold for all of them, because they change how you read any single one.
 
@@ -35,7 +35,7 @@ The local copy matches the installed compiler, and works without a network conne
 
 **None of them is the compiler.** The Learn page says the Reference is not a formal specification. When a document and the compiler disagree, the Reference's own introduction asks you to report it, so that the project can decide which one is wrong. The compiler's behavior is what your program meets.
 
-## 1.11.3 A method for finding an answer
+## A method for finding an answer
 
 With the groups and the shared facts, a lookup becomes a short procedure. Read the question for the thing it contains.
 
@@ -43,7 +43,7 @@ A question containing an item name, like `Option` or `extract_if`, goes to the s
 
 The opening question of this section, what `?` does with an `Option`, contains a syntax form, so the Reference is the first stop for the precise rules. The book is the better place if the reader has never seen `?` at all. The four people on the team were each right for a different reader.
 
-## 1.11.4 Try it yourself
+## Try it yourself
 
 Route each question to a document, then compare with the solutions.
 
