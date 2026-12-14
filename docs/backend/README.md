@@ -207,15 +207,15 @@
 ### Chapter 20: Advanced Distributed Systems Concepts
 
 
-- [The Opening Hook and the Method](./P2c20.md#1-the-opening-hook-and-the-method)
-- [Time, Clocks and Ordering](./P2c20.md#2-time-clocks-and-ordering)
-- [Leases, Fencing and Coordination Services](./P2c20.md#3-leases-fencing-and-coordination-services)
-- [Quorums, Read Repair and Anti-Entropy](./P2c20.md#4-quorums-read-repair-and-anti-entropy)
-- [Consistency Versus Availability](./P2c20.md#5-consistency-versus-availability)
-- [Probabilistic Data Structures](./P2c20.md#6-probabilistic-data-structures)
-- [CRDTs and Conflict Resolution](./P2c20.md#7-crdts-and-conflict-resolution)
-- [Multi-Region Active-Active Design](./P2c20.md#8-multi-region-active-active-design)
-- [Takeaway](./P2c20.md#9-takeaway)
+- [The Opening Hook and the Method](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#1-the-opening-hook-and-the-method)
+- [Time, Clocks and Ordering](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#2-time-clocks-and-ordering)
+- [Leases, Fencing and Coordination Services](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#3-leases-fencing-and-coordination-services)
+- [Quorums, Read Repair and Anti-Entropy](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#4-quorums-read-repair-and-anti-entropy)
+- [Consistency Versus Availability](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#5-consistency-versus-availability)
+- [Probabilistic Data Structures](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#6-probabilistic-data-structures)
+- [CRDTs and Conflict Resolution](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#7-crdts-and-conflict-resolution)
+- [Multi-Region Active-Active Design](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#8-multi-region-active-active-design)
+- [Takeaway](./P2c20-QA-Advanced-Distributed-Systems-Concepts.md#9-takeaway)
 
 ---
 
@@ -223,22 +223,32 @@
 
 ### Chapter 21: Object-Oriented Design Foundations
 
-- [The Opening Hook and the Method](./p2c21.md#1-the-opening-hook-and-the-method)
-- [Objects, Classes and Encapsulation](./p2c21.md#2-objects-classes-and-encapsulation)
-- [Constructors and Keeping Objects Valid](./p2c21.md#3-constructors-and-keeping-objects-valid)
-- [Abstraction: Interfaces and Abstract Types](./p2c21.md#4-abstraction-interfaces-and-abstract-types)
-- [Polymorphism](./p2c21.md#5-polymorphism)
-- [Inheritance and Its Limits](./p2c21.md#6-inheritance-and-its-limits)
-- [Association, Aggregation and Composition](./p2c21.md#7-association-aggregation-and-composition)
-- [Procedural Versus Object-Oriented Thinking](./p2c21.md#8-procedural-versus-object-oriented-thinking)
-- [Takeaway](./p2c21.md#9-takeaway)
+- [The Opening Hook and the Method](./p2c21-QA-Object-Oriented-Design-Foundations.md#1-the-opening-hook-and-the-method)
+- [Objects, Classes and Encapsulation](./p2c21-QA-Object-Oriented-Design-Foundations.md#2-objects-classes-and-encapsulation)
+- [Constructors and Keeping Objects Valid](./p2c21-QA-Object-Oriented-Design-Foundations.md#3-constructors-and-keeping-objects-valid)
+- [Abstraction: Interfaces and Abstract Types](./p2c21-QA-Object-Oriented-Design-Foundations.md#4-abstraction-interfaces-and-abstract-types)
+- [Polymorphism](./p2c21-QA-Object-Oriented-Design-Foundations.md#5-polymorphism)
+- [Inheritance and Its Limits](./p2c21-QA-Object-Oriented-Design-Foundations.md#6-inheritance-and-its-limits)
+- [Association, Aggregation and Composition](./p2c21-QA-Object-Oriented-Design-Foundations.md#7-association-aggregation-and-composition)
+- [Procedural Versus Object-Oriented Thinking](./p2c21-QA-Object-Oriented-Design-Foundations.md#8-procedural-versus-object-oriented-thinking)
+- [Takeaway](./p2c21-QA-Object-Oriented-Design-Foundations.md#9-takeaway)
 
 ### Chapter 22: UML and Modeling
 
-- Class diagrams, object diagrams
+<!-- - Class diagrams, object diagrams
 - Sequence diagrams, activity diagrams, state diagrams, use case diagrams
 - Database schema design at LLD level (tables, indexes, constraints)
-- API contracts at class/module level
+- API contracts at class/module level -->
+
+- [The Opening Hook and the Method](./p2c22-QA-UML-and-Modeling.md#1-the-opening-hook-and-the-method)
+- [Class and Object Diagrams: What Exists and How It Connects](./p2c22-QA-UML-and-Modeling.md#2-class-and-object-diagrams-what-exists-and-how-it-connects)
+- [Sequence Diagrams: Who Calls Whom, and in What Order](./p2c22-QA-UML-and-Modeling.md#3-sequence-diagrams-who-calls-whom-and-in-what-order)
+- [Use Case and Activity Diagrams: Goals, Steps and Branches](./p2c22-QA-UML-and-Modeling.md#4-use-case-and-activity-diagrams-goals-steps-and-branches)
+- [State Diagrams: What a Thing May Do Next](./p2c22-QA-UML-and-Modeling.md#5-state-diagrams-what-a-thing-may-do-next)
+- [Database Schema Design at the LLD Level](./p2c22-QA-UML-and-Modeling.md#6-database-schema-design-at-the-lld-level)
+- [API Contracts at the Class and Module Level](./p2c22-QA-UML-and-Modeling.md#7-api-contracts-at-the-class-and-module-level)
+- [Keeping Diagrams Honest](./p2c22-QA-UML-and-Modeling.md#8-keeping-diagrams-honest)
+- [Takeaway](./p2c22-QA-UML-and-Modeling.md#9-takeaway)
 
 ### Chapter 23: Design Principles
 

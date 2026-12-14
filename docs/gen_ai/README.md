@@ -80,17 +80,17 @@
 
 ### Chapter 6: The Transformer Architecture
 
-- 6.1 Attention mechanism
-    - 6.1.1 Self-attention
-    - 6.1.2 Scaled dot-product attention
-    - 6.1.3 Multi-head attention
-    - 6.1.4 Causal masking
-- 6.2 Positional information (sinusoidal, learned, RoPE, ALiBi)
-- 6.3 Residual connections
-- 6.4 Layer normalization (LayerNorm, RMSNorm)
-- 6.5 Feed-forward layers
-- 6.6 Encoder-only, decoder-only, encoder-decoder variants
-- 6.7 Implementing a transformer language model in PyTorch
+- [6.1 Attention mechanism](./c6-QA-Transformer-Architecture.md#61-attention-mechanism)
+    - [6.1.1 Self-attention](./c6-QA-Transformer-Architecture.md#611-self-attention)
+    - [6.1.2 Scaled dot-product attention](./c6-QA-Transformer-Architecture.md#612-scaled-dot-product-attention)
+    - [6.1.3 Multi-head attention](./c6-QA-Transformer-Architecture.md#613-multi-head-attention)
+    - [6.1.4 Causal masking](./c6-QA-Transformer-Architecture.md#614-causal-masking)
+- [6.2 Positional information (sinusoidal, learned, RoPE, ALiBi)](./c6-QA-Transformer-Architecture.md#62-positional-information)
+- [6.3 Residual connections](./c6-QA-Transformer-Architecture.md#63-residual-connections)
+- [6.4 Layer normalization (LayerNorm, RMSNorm)](./c6-QA-Transformer-Architecture.md#64-layer-normalization-layernorm-rmsnorm)
+- [6.5 Feed-forward layers](./c6-QA-Transformer-Architecture.md#65-feed-forward-layers)
+- [6.6 Encoder-only, decoder-only, encoder-decoder variants](./c6-QA-Transformer-Architecture.md#66-encoder-only-decoder-only-and-encoder-decoder-variants)
+- [6.7 Implementing a transformer language model in PyTorch](./c6-QA-Transformer-Architecture.md#67-implementing-a-transformer-language-model-in-pytorch)
 
 ### Chapter 7: Modern LLM Architectures
 
