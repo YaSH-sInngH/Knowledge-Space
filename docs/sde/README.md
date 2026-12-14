@@ -392,78 +392,78 @@ Metadata: baseline 2 (practical) · **P1**
 
 ### 4.4 Asynchronous processing
 
-- [ ] <a id="topic-4-4-1"></a> **[4.4.1](#topic-4-4-1)** Celery tasks, retries, and idempotency
-- [ ] <a id="topic-4-4-2"></a> **[4.4.2](#topic-4-4-2)** Celery beat vs cron
-- [ ] <a id="topic-4-4-3"></a> **[4.4.3](#topic-4-4-3)** RabbitMQ acknowledgements, redelivery, and dead-letter queues (DLQ)
-- [ ] <a id="topic-4-4-4"></a> **[4.4.4](#topic-4-4-4)** Redis queues
-- [ ] <a id="topic-4-4-5"></a> **[4.4.5](#topic-4-4-5)** Kafka concepts
-- [ ] <a id="topic-4-4-6"></a> **[4.4.6](#topic-4-4-6)** Kafka vs RabbitMQ/Celery
+- [ ] <a id="topic-4-4-1"></a> **[4.4.1](#topic-4-4-1)** [Celery tasks, retries, and idempotency](QA-4.4.1-celery-tasks-retries-and-idempotency.md#topic-4-4-1)
+- [ ] <a id="topic-4-4-2"></a> **[4.4.2](#topic-4-4-2)** [Celery beat vs cron](QA-4.4.2-celery-beat-vs-cron.md#topic-4-4-2)
+- [ ] <a id="topic-4-4-3"></a> **[4.4.3](#topic-4-4-3)** [RabbitMQ acknowledgements, redelivery, and dead-letter queues (DLQ)](QA-4.4.3-rabbitmq-acknowledgements-redelivery-and-dead-letter-queues.md#topic-4-4-3)
+- [ ] <a id="topic-4-4-4"></a> **[4.4.4](#topic-4-4-4)** [Redis queues](QA-4.4.4-redis-queues.md#topic-4-4-4)
+- [ ] <a id="topic-4-4-5"></a> **[4.4.5](#topic-4-4-5)** [Kafka concepts](QA-4.4.5-kafka-concepts.md#topic-4-4-5)
+- [ ] <a id="topic-4-4-6"></a> **[4.4.6](#topic-4-4-6)** [Kafka vs RabbitMQ/Celery](QA-4.4.6-kafka-vs-rabbitmq-and-celery.md#topic-4-4-6)
 
 <a id="topic-4-5"></a>
 
 ### 4.5 Caching
 
-- [ ] <a id="topic-4-5-1"></a> **[4.5.1](#topic-4-5-1)** Cache-aside
-- [ ] <a id="topic-4-5-2"></a> **[4.5.2](#topic-4-5-2)** Time to live (TTL)
-- [ ] <a id="topic-4-5-3"></a> **[4.5.3](#topic-4-5-3)** Cache invalidation
-- [ ] <a id="topic-4-5-4"></a> **[4.5.4](#topic-4-5-4)** Cache stampede
+- [ ] <a id="topic-4-5-1"></a> **[4.5.1](#topic-4-5-1)** [Cache-aside](QA-4.5.1-cache-aside.md#topic-4-5-1)
+- [ ] <a id="topic-4-5-2"></a> **[4.5.2](#topic-4-5-2)** [Time to live (TTL)](QA-4.5.2-time-to-live-ttl.md#topic-4-5-2)
+- [ ] <a id="topic-4-5-3"></a> **[4.5.3](#topic-4-5-3)** [Cache invalidation](QA-4.5.3-cache-invalidation.md#topic-4-5-3)
+- [ ] <a id="topic-4-5-4"></a> **[4.5.4](#topic-4-5-4)** [Cache stampede](QA-4.5.4-cache-stampede.md#topic-4-5-4)
 
 <a id="topic-4-6"></a>
 
 ### 4.6 External integrations
 
-- [ ] <a id="topic-4-6-1"></a> **[4.6.1](#topic-4-6-1)** Webhooks: retries, signatures, and duplicate handling
-- [ ] <a id="topic-4-6-2"></a> **[4.6.2](#topic-4-6-2)** Twilio/LiveKit architecture: defend your Staffmind work
+- [ ] <a id="topic-4-6-1"></a> **[4.6.1](#topic-4-6-1)** [Webhooks: retries, signatures, and duplicate handling](QA-4.6.1-webhooks-retries-signatures-and-duplicate-handling.md#topic-4-6-1)
+- [ ] <a id="topic-4-6-2"></a> **[4.6.2](#topic-4-6-2)** [Twilio/LiveKit architecture: defend your Staffmind work](QA-4.6.2-twilio-livekit-architecture-defend-your-staffmind-work.md#topic-4-6-2)
 
 <a id="topic-4-7"></a>
 
 ### 4.7 API and domain correctness
 
-- [ ] <a id="topic-4-7-1"></a> **[4.7.1](#topic-4-7-1)** Explicit business invariants
-- [ ] <a id="topic-4-7-2"></a> **[4.7.2](#topic-4-7-2)** State transitions
-- [ ] <a id="topic-4-7-3"></a> **[4.7.3](#topic-4-7-3)** Idempotency-key scope and expiry
-- [ ] <a id="topic-4-7-4"></a> **[4.7.4](#topic-4-7-4)** Request fingerprints
-- [ ] <a id="topic-4-7-5"></a> **[4.7.5](#topic-4-7-5)** Optimistic concurrency
-- [ ] <a id="topic-4-7-6"></a> **[4.7.6](#topic-4-7-6)** Schema compatibility
-- [ ] <a id="topic-4-7-7"></a> **[4.7.7](#topic-4-7-7)** Consistent error contracts
+- [ ] <a id="topic-4-7-1"></a> **[4.7.1](#topic-4-7-1)** [Explicit business invariants](QA-4.7.1-explicit-business-invariants.md#topic-4-7-1)
+- [ ] <a id="topic-4-7-2"></a> **[4.7.2](#topic-4-7-2)** [State transitions](QA-4.7.2-state-transitions.md#topic-4-7-2)
+- [ ] <a id="topic-4-7-3"></a> **[4.7.3](#topic-4-7-3)** [Idempotency-key scope and expiry](QA-4.7.3-idempotency-key-scope-and-expiry.md#topic-4-7-3)
+- [ ] <a id="topic-4-7-4"></a> **[4.7.4](#topic-4-7-4)** [Request fingerprints](QA-4.7.4-request-fingerprints.md#topic-4-7-4)
+- [ ] <a id="topic-4-7-5"></a> **[4.7.5](#topic-4-7-5)** [Optimistic concurrency](QA-4.7.5-optimistic-concurrency.md#topic-4-7-5)
+- [ ] <a id="topic-4-7-6"></a> **[4.7.6](#topic-4-7-6)** [Schema compatibility](QA-4.7.6-schema-compatibility.md#topic-4-7-6)
+- [ ] <a id="topic-4-7-7"></a> **[4.7.7](#topic-4-7-7)** [Consistent error contracts](QA-4.7.7-consistent-error-contracts.md#topic-4-7-7)
 
 <a id="topic-4-8"></a>
 
 ### 4.8 End-to-end asynchronous delivery
 
-- [ ] <a id="topic-4-8-1"></a> **[4.8.1](#topic-4-8-1)** Transactional outbox and inbox
-- [ ] <a id="topic-4-8-2"></a> **[4.8.2](#topic-4-8-2)** Consumer deduplication
-- [ ] <a id="topic-4-8-3"></a> **[4.8.3](#topic-4-8-3)** Retry ownership across layers
-- [ ] <a id="topic-4-8-4"></a> **[4.8.4](#topic-4-8-4)** Poison messages
-- [ ] <a id="topic-4-8-5"></a> **[4.8.5](#topic-4-8-5)** Replay and reconciliation
-- [ ] <a id="topic-4-8-6"></a> **[4.8.6](#topic-4-8-6)** Why a queue guarantee does not make an external side effect exactly once
+- [ ] <a id="topic-4-8-1"></a> **[4.8.1](#topic-4-8-1)** [Transactional outbox and inbox](QA-4.8.1-transactional-outbox-and-inbox.md#topic-4-8-1)
+- [ ] <a id="topic-4-8-2"></a> **[4.8.2](#topic-4-8-2)** [Consumer deduplication](QA-4.8.2-consumer-deduplication.md#topic-4-8-2)
+- [ ] <a id="topic-4-8-3"></a> **[4.8.3](#topic-4-8-3)** [Retry ownership across layers](QA-4.8.3-retry-ownership-across-layers.md#topic-4-8-3)
+- [ ] <a id="topic-4-8-4"></a> **[4.8.4](#topic-4-8-4)** [Poison messages](QA-4.8.4-poison-messages.md#topic-4-8-4)
+- [ ] <a id="topic-4-8-5"></a> **[4.8.5](#topic-4-8-5)** [Replay and reconciliation](QA-4.8.5-replay-and-reconciliation.md#topic-4-8-5)
+- [ ] <a id="topic-4-8-6"></a> **[4.8.6](#topic-4-8-6)** [Why a queue guarantee does not make an external side effect exactly once](QA-4.8.6-why-a-queue-guarantee-does-not-make-an-external-side-effect-exactly-once.md#topic-4-8-6)
 
 <a id="topic-4-9"></a>
 
 ### 4.9 Security in implementation
 
-- [ ] <a id="topic-4-9-1"></a> **[4.9.1](#topic-4-9-1)** Object-level and tenant authorization
-- [ ] <a id="topic-4-9-2"></a> **[4.9.2](#topic-4-9-2)** Cookie and session security
-- [ ] <a id="topic-4-9-3"></a> **[4.9.3](#topic-4-9-3)** CSRF
-- [ ] <a id="topic-4-9-4"></a> **[4.9.4](#topic-4-9-4)** XSS
-- [ ] <a id="topic-4-9-5"></a> **[4.9.5](#topic-4-9-5)** SQL injection
-- [ ] <a id="topic-4-9-6"></a> **[4.9.6](#topic-4-9-6)** SSRF
-- [ ] <a id="topic-4-9-7"></a> **[4.9.7](#topic-4-9-7)** File-upload validation
-- [ ] <a id="topic-4-9-8"></a> **[4.9.8](#topic-4-9-8)** Webhook replay
-- [ ] <a id="topic-4-9-9"></a> **[4.9.9](#topic-4-9-9)** Token expiry and revocation
-- [ ] <a id="topic-4-9-10"></a> **[4.9.10](#topic-4-9-10)** Secret rotation
-- [ ] <a id="topic-4-9-11"></a> **[4.9.11](#topic-4-9-11)** Least privilege
-- [ ] <a id="topic-4-9-12"></a> **[4.9.12](#topic-4-9-12)** Sensitive-log redaction
+- [ ] <a id="topic-4-9-1"></a> **[4.9.1](#topic-4-9-1)** [Object-level and tenant authorization](QA-4.9.1-object-level-and-tenant-authorization.md#topic-4-9-1)
+- [ ] <a id="topic-4-9-2"></a> **[4.9.2](#topic-4-9-2)** [Cookie and session security](QA-4.9.2-cookie-and-session-security.md#topic-4-9-2)
+- [ ] <a id="topic-4-9-3"></a> **[4.9.3](#topic-4-9-3)** [CSRF](QA-4.9.3-csrf.md#topic-4-9-3)
+- [ ] <a id="topic-4-9-4"></a> **[4.9.4](#topic-4-9-4)** [XSS](QA-4.9.4-xss.md#topic-4-9-4)
+- [ ] <a id="topic-4-9-5"></a> **[4.9.5](#topic-4-9-5)** [SQL injection](QA-4.9.5-sql-injection.md#topic-4-9-5)
+- [ ] <a id="topic-4-9-6"></a> **[4.9.6](#topic-4-9-6)** [SSRF](QA-4.9.6-ssrf.md#topic-4-9-6)
+- [ ] <a id="topic-4-9-7"></a> **[4.9.7](#topic-4-9-7)** [File-upload validation](QA-4.9.7-file-upload-validation.md#topic-4-9-7)
+- [ ] <a id="topic-4-9-8"></a> **[4.9.8](#topic-4-9-8)** [Webhook replay](QA-4.9.8-webhook-replay.md#topic-4-9-8)
+- [ ] <a id="topic-4-9-9"></a> **[4.9.9](#topic-4-9-9)** [Token expiry and revocation](QA-4.9.9-token-expiry-and-revocation.md#topic-4-9-9)
+- [ ] <a id="topic-4-9-10"></a> **[4.9.10](#topic-4-9-10)** [Secret rotation](QA-4.9.10-secret-rotation.md#topic-4-9-10)
+- [ ] <a id="topic-4-9-11"></a> **[4.9.11](#topic-4-9-11)** [Least privilege](QA-4.9.11-least-privilege.md#topic-4-9-11)
+- [ ] <a id="topic-4-9-12"></a> **[4.9.12](#topic-4-9-12)** [Sensitive-log redaction](QA-4.9.12-sensitive-log-redaction.md#topic-4-9-12)
 
 <a id="topic-4-10"></a>
 
 ### 4.10 Backend correctness drills
 
-- [ ] <a id="topic-4-10-1"></a> **[4.10.1](#topic-4-10-1)** Concurrently retry an order request
-- [ ] <a id="topic-4-10-2"></a> **[4.10.2](#topic-4-10-2)** Crash a worker after an external side effect
-- [ ] <a id="topic-4-10-3"></a> **[4.10.3](#topic-4-10-3)** Replay a signed webhook
-- [ ] <a id="topic-4-10-4"></a> **[4.10.4](#topic-4-10-4)** Attempt cross-tenant reads and writes
-- [ ] <a id="topic-4-10-5"></a> **[4.10.5](#topic-4-10-5)** Define expected outcomes and prove them with integration tests ([14](#chapter-14))
+- [ ] <a id="topic-4-10-1"></a> **[4.10.1](#topic-4-10-1)** [Concurrently retry an order request](QA-4.10.1-concurrently-retry-an-order-request.md#topic-4-10-1)
+- [ ] <a id="topic-4-10-2"></a> **[4.10.2](#topic-4-10-2)** [Crash a worker after an external side effect](QA-4.10.2-crash-a-worker-after-an-external-side-effect.md#topic-4-10-2)
+- [ ] <a id="topic-4-10-3"></a> **[4.10.3](#topic-4-10-3)** [Replay a signed webhook](QA-4.10.3-replay-a-signed-webhook.md#topic-4-10-3)
+- [ ] <a id="topic-4-10-4"></a> **[4.10.4](#topic-4-10-4)** [Attempt cross-tenant reads and writes](QA-4.10.4-attempt-cross-tenant-reads-and-writes.md#topic-4-10-4)
+- [ ] <a id="topic-4-10-5"></a> **[4.10.5](#topic-4-10-5)** [Define expected outcomes and prove them with integration tests](QA-4.10.5-define-expected-outcomes-and-prove-them-with-integration-tests.md#topic-4-10-5) ([14](#chapter-14))
 
 <a id="chapter-5"></a>
 
@@ -475,15 +475,15 @@ Metadata: baseline 2 · **P1** (rewritten)
 
 ### 5.1 Framework
 
-- [ ] <a id="topic-5-1-1"></a> **[5.1.1](#topic-5-1-1)** Clarify functional and non-functional requirements → estimate scale → define API → data model → HLD → deep dive → bottlenecks → trade-offs → **"now it breaks" phase**
-- [ ] <a id="topic-5-1-2"></a> **[5.1.2](#topic-5-1-2)** Ask clarifying questions before drawing anything
+- [ ] <a id="topic-5-1-1"></a> **[5.1.1](#topic-5-1-1)** [Clarify functional and non-functional requirements → estimate scale → define API → data model → HLD → deep dive → bottlenecks → trade-offs → **"now it breaks" phase**](QA-5.1.1-requirements-to-failure-analysis.md#topic-5-1-1)
+- [ ] <a id="topic-5-1-2"></a> **[5.1.2](#topic-5-1-2)** [Ask clarifying questions before drawing anything](QA-5.1.2-ask-clarifying-questions-before-drawing-anything.md#topic-5-1-2)
 
 <a id="topic-5-2"></a>
 
 ### 5.2 Back-of-envelope estimation
 
-- [ ] <a id="topic-5-2-1"></a> **[5.2.1](#topic-5-2-1)** DAU → read/write QPS, peak factor, storage per year, bandwidth, cache size
-- [ ] <a id="topic-5-2-2"></a> **[5.2.2](#topic-5-2-2)** Latency and size reference numbers; powers of two
+- [ ] <a id="topic-5-2-1"></a> **[5.2.1](#topic-5-2-1)** [DAU → read/write QPS, peak factor, storage per year, bandwidth, cache size](QA-5.2.1-dau-to-qps-storage-bandwidth-and-cache-size.md#topic-5-2-1)
+- [ ] <a id="topic-5-2-2"></a> **[5.2.2](#topic-5-2-2)** [Latency and size reference numbers; powers of two](QA-5.2.2-latency-size-reference-numbers-and-powers-of-two.md#topic-5-2-2)
 
 <a id="topic-5-3"></a>
 
