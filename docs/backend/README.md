@@ -252,11 +252,21 @@
 
 ### Chapter 23: Design Principles
 
-- SOLID (single responsibility, open-closed, Liskov substitution, interface segregation, dependency inversion)
+<!-- - SOLID (single responsibility, open-closed, Liskov substitution, interface segregation, dependency inversion)
 - GRASP, DRY, KISS, YAGNI
 - Law of Demeter, composition over inheritance
 - Coupling and cohesion, modularity and interfaces
-- Dependency injection and inversion of control
+- Dependency injection and inversion of control -->
+
+- [The Opening Hook and the Method](./p2c23-QA-Design-Principles.md#1-the-opening-hook-and-the-method)
+- [Single Responsibility, Coupling and Cohesion](./p2c23-QA-Design-Principles.md#2-single-responsibility-coupling-and-cohesion)
+- [Open-Closed: Extending Without Editing](./p2c23-QA-Design-Principles.md#3-open-closed-extending-without-editing)
+- [Liskov Substitution and Interface Segregation](./p2c23-QA-Design-Principles.md#4-liskov-substitution-and-interface-segregation)
+- [Dependency Inversion, Dependency Injection and Inversion of Control](./p2c23-QA-Design-Principles.md#5-dependency-inversion-dependency-injection-and-inversion-of-control)
+- [DRY, KISS and YAGNI: Principles That Pull Against Each Other](./p2c23-QA-Design-Principles.md#6-dry-kiss-and-yagni-principles-that-pull-against-each-other)
+- [GRASP: Deciding Who Does the Work](./p2c23-QA-Design-Principles.md#7-grasp-deciding-who-does-the-work)
+- [Law of Demeter, Composition Over Inheritance and Modularity](./p2c23-QA-Design-Principles.md#8-law-of-demeter-composition-over-inheritance-and-modularity)
+- [Takeaway](https://)
 
 ### Chapter 24: Design Patterns
 
