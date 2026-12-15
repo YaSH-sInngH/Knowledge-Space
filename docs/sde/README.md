@@ -489,84 +489,84 @@ Metadata: baseline 2 · **P1** (rewritten)
 
 ### 5.3 System building blocks and trade-offs
 
-- [ ] <a id="topic-5-3-1"></a> **[5.3.1](#topic-5-3-1)** L4 vs L7 load balancers and balancing algorithms
-- [ ] <a id="topic-5-3-2"></a> **[5.3.2](#topic-5-3-2)** Reverse proxy
-- [ ] <a id="topic-5-3-3"></a> **[5.3.3](#topic-5-3-3)** API gateway
-- [ ] <a id="topic-5-3-4"></a> **[5.3.4](#topic-5-3-4)** Caching layers, eviction, and invalidation
-- [ ] <a id="topic-5-3-5"></a> **[5.3.5](#topic-5-3-5)** Content delivery network (CDN)
-- [ ] <a id="topic-5-3-6"></a> **[5.3.6](#topic-5-3-6)** Replication
-- [ ] <a id="topic-5-3-7"></a> **[5.3.7](#topic-5-3-7)** Sharding and partitioning
-- [ ] <a id="topic-5-3-8"></a> **[5.3.8](#topic-5-3-8)** Indexing
-- [ ] <a id="topic-5-3-9"></a> **[5.3.9](#topic-5-3-9)** Consistency models and CAP
-- [ ] <a id="topic-5-3-10"></a> **[5.3.10](#topic-5-3-10)** RabbitMQ vs Kafka vs SQS
-- [ ] <a id="topic-5-3-11"></a> **[5.3.11](#topic-5-3-11)** Queue/stream ordering, acknowledgement, redelivery, and DLQ
-- [ ] <a id="topic-5-3-12"></a> **[5.3.12](#topic-5-3-12)** Polling, SSE, and WebSocket
-- [ ] <a id="topic-5-3-13"></a> **[5.3.13](#topic-5-3-13)** Blob storage
-- [ ] <a id="topic-5-3-14"></a> **[5.3.14](#topic-5-3-14)** Inverted-index search (concept)
-- [ ] <a id="topic-5-3-15"></a> **[5.3.15](#topic-5-3-15)** Token bucket rate limiting
-- [ ] <a id="topic-5-3-16"></a> **[5.3.16](#topic-5-3-16)** Leaky bucket rate limiting
-- [ ] <a id="topic-5-3-17"></a> **[5.3.17](#topic-5-3-17)** Sliding-window rate limiting
-- [ ] <a id="topic-5-3-18"></a> **[5.3.18](#topic-5-3-18)** ID generation
-- [ ] <a id="topic-5-3-19"></a> **[5.3.19](#topic-5-3-19)** Consistent hashing
-- [ ] <a id="topic-5-3-20"></a> **[5.3.20](#topic-5-3-20)** Bloom filter
-- [ ] <a id="topic-5-3-21"></a> **[5.3.21](#topic-5-3-21)** Distributed locks
+- [ ] <a id="topic-5-3-1"></a> **[5.3.1](#topic-5-3-1)** [L4 vs L7 load balancers and balancing algorithms](QA-5.3.1-l4-vs-l7-load-balancers-and-balancing-algorithms.md#topic-5-3-1)
+- [ ] <a id="topic-5-3-2"></a> **[5.3.2](#topic-5-3-2)** [Reverse proxy](QA-5.3.2-reverse-proxy.md#topic-5-3-2)
+- [ ] <a id="topic-5-3-3"></a> **[5.3.3](#topic-5-3-3)** [API gateway](QA-5.3.3-api-gateway.md#topic-5-3-3)
+- [ ] <a id="topic-5-3-4"></a> **[5.3.4](#topic-5-3-4)** [Caching layers, eviction, and invalidation](QA-5.3.4-caching-layers-eviction-and-invalidation.md#topic-5-3-4)
+- [ ] <a id="topic-5-3-5"></a> **[5.3.5](#topic-5-3-5)** [Content delivery network (CDN)](QA-5.3.5-content-delivery-network-cdn.md#topic-5-3-5)
+- [ ] <a id="topic-5-3-6"></a> **[5.3.6](#topic-5-3-6)** [Replication](QA-5.3.6-replication.md#topic-5-3-6)
+- [ ] <a id="topic-5-3-7"></a> **[5.3.7](#topic-5-3-7)** [Sharding and partitioning](QA-5.3.7-sharding-and-partitioning.md#topic-5-3-7)
+- [ ] <a id="topic-5-3-8"></a> **[5.3.8](#topic-5-3-8)** [Indexing](QA-5.3.8-indexing.md#topic-5-3-8)
+- [ ] <a id="topic-5-3-9"></a> **[5.3.9](#topic-5-3-9)** [Consistency models and CAP](QA-5.3.9-consistency-models-and-cap.md#topic-5-3-9)
+- [ ] <a id="topic-5-3-10"></a> **[5.3.10](#topic-5-3-10)** [RabbitMQ vs Kafka vs SQS](QA-5.3.10-rabbitmq-vs-kafka-vs-sqs.md#topic-5-3-10)
+- [ ] <a id="topic-5-3-11"></a> **[5.3.11](#topic-5-3-11)** [Queue/stream ordering, acknowledgement, redelivery, and DLQ](QA-5.3.11-queue-stream-ordering-acknowledgement-redelivery-and-dlq.md#topic-5-3-11)
+- [ ] <a id="topic-5-3-12"></a> **[5.3.12](#topic-5-3-12)** [Polling, SSE, and WebSocket](QA-5.3.12-polling-sse-and-websocket.md#topic-5-3-12)
+- [ ] <a id="topic-5-3-13"></a> **[5.3.13](#topic-5-3-13)** [Blob storage](QA-5.3.13-blob-storage.md#topic-5-3-13)
+- [ ] <a id="topic-5-3-14"></a> **[5.3.14](#topic-5-3-14)** [Inverted-index search (concept)](QA-5.3.14-inverted-index-search-concept.md#topic-5-3-14)
+- [ ] <a id="topic-5-3-15"></a> **[5.3.15](#topic-5-3-15)** [Token bucket rate limiting](QA-5.3.15-token-bucket-rate-limiting.md#topic-5-3-15)
+- [ ] <a id="topic-5-3-16"></a> **[5.3.16](#topic-5-3-16)** [Leaky bucket rate limiting](QA-5.3.16-leaky-bucket-rate-limiting.md#topic-5-3-16)
+- [ ] <a id="topic-5-3-17"></a> **[5.3.17](#topic-5-3-17)** [Sliding-window rate limiting](QA-5.3.17-sliding-window-rate-limiting.md#topic-5-3-17)
+- [ ] <a id="topic-5-3-18"></a> **[5.3.18](#topic-5-3-18)** [ID generation](QA-5.3.18-id-generation.md#topic-5-3-18)
+- [ ] <a id="topic-5-3-19"></a> **[5.3.19](#topic-5-3-19)** [Consistent hashing](QA-5.3.19-consistent-hashing.md#topic-5-3-19)
+- [ ] <a id="topic-5-3-20"></a> **[5.3.20](#topic-5-3-20)** [Bloom filter](QA-5.3.20-bloom-filter.md#topic-5-3-20)
+- [ ] <a id="topic-5-3-21"></a> **[5.3.21](#topic-5-3-21)** [Distributed locks](QA-5.3.21-distributed-locks.md#topic-5-3-21)
 
 <a id="topic-5-4"></a>
 
 ### 5.4 Reliability patterns
 
-- [ ] <a id="topic-5-4-1"></a> **[5.4.1](#topic-5-4-1)** Idempotent consumers and idempotency keys
-- [ ] <a id="topic-5-4-2"></a> **[5.4.2](#topic-5-4-2)** Deduplication and webhook duplicate handling
-- [ ] <a id="topic-5-4-3"></a> **[5.4.3](#topic-5-4-3)** Outbox pattern and enqueue-before-commit race
-- [ ] <a id="topic-5-4-4"></a> **[5.4.4](#topic-5-4-4)** Closing the gap between job success and acknowledgement
-- [ ] <a id="topic-5-4-5"></a> **[5.4.5](#topic-5-4-5)** Retries with backoff and jitter
-- [ ] <a id="topic-5-4-6"></a> **[5.4.6](#topic-5-4-6)** Timeouts
-- [ ] <a id="topic-5-4-7"></a> **[5.4.7](#topic-5-4-7)** Circuit breaker
-- [ ] <a id="topic-5-4-8"></a> **[5.4.8](#topic-5-4-8)** Saga and compensation (concept)
-- [ ] <a id="topic-5-4-9"></a> **[5.4.9](#topic-5-4-9)** Unique constraints, row locks, and optimistic locking for concurrent registrations
-- [ ] <a id="topic-5-4-10"></a> **[5.4.10](#topic-5-4-10)** Monolith-to-microservices migration: strangler pattern and shared-data dependencies
+- [ ] <a id="topic-5-4-1"></a> **[5.4.1](#topic-5-4-1)** [Idempotent consumers and idempotency keys](QA-5.4.1-idempotent-consumers-and-idempotency-keys.md#topic-5-4-1)
+- [ ] <a id="topic-5-4-2"></a> **[5.4.2](#topic-5-4-2)** [Deduplication and webhook duplicate handling](QA-5.4.2-deduplication-and-webhook-duplicate-handling.md#topic-5-4-2)
+- [ ] <a id="topic-5-4-3"></a> **[5.4.3](#topic-5-4-3)** [Outbox pattern and enqueue-before-commit race](QA-5.4.3-outbox-pattern-and-enqueue-before-commit-race.md#topic-5-4-3)
+- [ ] <a id="topic-5-4-4"></a> **[5.4.4](#topic-5-4-4)** [Closing the gap between job success and acknowledgement](QA-5.4.4-closing-the-gap-between-job-success-and-acknowledgement.md#topic-5-4-4)
+- [ ] <a id="topic-5-4-5"></a> **[5.4.5](#topic-5-4-5)** [Retries with backoff and jitter](QA-5.4.5-retries-with-backoff-and-jitter.md#topic-5-4-5)
+- [ ] <a id="topic-5-4-6"></a> **[5.4.6](#topic-5-4-6)** [Timeouts](QA-5.4.6-timeouts.md#topic-5-4-6)
+- [ ] <a id="topic-5-4-7"></a> **[5.4.7](#topic-5-4-7)** [Circuit breaker](QA-5.4.7-circuit-breaker.md#topic-5-4-7)
+- [ ] <a id="topic-5-4-8"></a> **[5.4.8](#topic-5-4-8)** [Saga and compensation (concept)](QA-5.4.8-saga-and-compensation-concept.md#topic-5-4-8)
+- [ ] <a id="topic-5-4-9"></a> **[5.4.9](#topic-5-4-9)** [Unique constraints, row locks, and optimistic locking for concurrent registrations](QA-5.4.9-unique-constraints-row-locks-and-optimistic-locking-for-concurrent-registrations.md#topic-5-4-9)
+- [ ] <a id="topic-5-4-10"></a> **[5.4.10](#topic-5-4-10)** [Monolith-to-microservices migration: strangler pattern and shared-data dependencies](QA-5.4.10-monolith-to-microservices-migration-strangler-pattern-and-shared-data-dependencies.md#topic-5-4-10)
 
 <a id="topic-5-5"></a>
 
 ### 5.5 Design catalogue
 
-- [ ] <a id="topic-5-5-1"></a> **[5.5.1](#topic-5-5-1)** Tier 1 (first): URL shortener
-- [ ] <a id="topic-5-5-2"></a> **[5.5.2](#topic-5-5-2)** Tier 1 (first): rate limiter
-- [ ] <a id="topic-5-5-3"></a> **[5.5.3](#topic-5-5-3)** Tier 1 (first): notification service (email/SMS with retries and dedupe)
-- [ ] <a id="topic-5-5-4"></a> **[5.5.4](#topic-5-5-4)** Tier 1 (first): file upload + processing pipeline
-- [ ] <a id="topic-5-5-5"></a> **[5.5.5](#topic-5-5-5)** Tier 1 (first): job scheduler/task queue
-- [ ] <a id="topic-5-5-6"></a> **[5.5.6](#topic-5-5-6)** Tier 1 (first): chat / real-time updates
-- [ ] <a id="topic-5-5-7"></a> **[5.5.7](#topic-5-5-7)** Tier 2: payments/wallet/fund transfer (ledger, idempotency)
-- [ ] <a id="topic-5-5-8"></a> **[5.5.8](#topic-5-5-8)** Tier 2: booking system (double booking, seat locking)
-- [ ] <a id="topic-5-5-9"></a> **[5.5.9](#topic-5-5-9)** Tier 2: e-commerce order flow
-- [ ] <a id="topic-5-5-10"></a> **[5.5.10](#topic-5-5-10)** Tier 2: multi-tenant SaaS
-- [ ] <a id="topic-5-5-11"></a> **[5.5.11](#topic-5-5-11)** Tier 2: news feed
-- [ ] <a id="topic-5-5-12"></a> **[5.5.12](#topic-5-5-12)** Tier 2: autocomplete
-- [ ] <a id="topic-5-5-13"></a> **[5.5.13](#topic-5-5-13)** Tier 2: unique-ID service
-- [ ] <a id="topic-5-5-14"></a> **[5.5.14](#topic-5-5-14)** Tier 2: event/analytics ingestion
-- [ ] <a id="topic-5-5-15"></a> **[5.5.15](#topic-5-5-15)** Tier 3 (AI/data): enterprise assistant (RAG + security + hallucination controls)
-- [ ] <a id="topic-5-5-16"></a> **[5.5.16](#topic-5-5-16)** Tier 3 (AI/data): high-volume chatbot (1M requests; consistent answers; caching)
-- [ ] <a id="topic-5-5-17"></a> **[5.5.17](#topic-5-5-17)** Tier 3 (AI/data): document-intelligence pipeline
-- [ ] <a id="topic-5-5-18"></a> **[5.5.18](#topic-5-5-18)** Tier 3 (AI/data): voice-agent platform
-- [ ] <a id="topic-5-5-19"></a> **[5.5.19](#topic-5-5-19)** Tier 3 (AI/data): agent workflow engine
-- [ ] <a id="topic-5-5-20"></a> **[5.5.20](#topic-5-5-20)** Tier 3 (AI/data): end-to-end data pipeline
+- [ ] <a id="topic-5-5-1"></a> **[5.5.1](#topic-5-5-1)** [Tier 1 (first): URL shortener](QA-5.5.1-url-shortener.md#topic-5-5-1)
+- [ ] <a id="topic-5-5-2"></a> **[5.5.2](#topic-5-5-2)** [Tier 1 (first): rate limiter](QA-5.5.2-rate-limiter.md#topic-5-5-2)
+- [ ] <a id="topic-5-5-3"></a> **[5.5.3](#topic-5-5-3)** [Tier 1 (first): notification service (email/SMS with retries and dedupe)](QA-5.5.3-notification-service.md#topic-5-5-3)
+- [ ] <a id="topic-5-5-4"></a> **[5.5.4](#topic-5-5-4)** [Tier 1 (first): file upload + processing pipeline](QA-5.5.4-file-upload-and-processing-pipeline.md#topic-5-5-4)
+- [ ] <a id="topic-5-5-5"></a> **[5.5.5](#topic-5-5-5)** [Tier 1 (first): job scheduler/task queue](QA-5.5.5-job-scheduler-and-task-queue.md#topic-5-5-5)
+- [ ] <a id="topic-5-5-6"></a> **[5.5.6](#topic-5-5-6)** [Tier 1 (first): chat / real-time updates](QA-5.5.6-chat-and-real-time-updates.md#topic-5-5-6)
+- [ ] <a id="topic-5-5-7"></a> **[5.5.7](#topic-5-5-7)** [Tier 2: payments/wallet/fund transfer (ledger, idempotency)](QA-5.5.7-payments-wallet-and-fund-transfer.md#topic-5-5-7)
+- [ ] <a id="topic-5-5-8"></a> **[5.5.8](#topic-5-5-8)** [Tier 2: booking system (double booking, seat locking)](QA-5.5.8-booking-system.md#topic-5-5-8)
+- [ ] <a id="topic-5-5-9"></a> **[5.5.9](#topic-5-5-9)** [Tier 2: e-commerce order flow](QA-5.5.9-e-commerce-order-flow.md#topic-5-5-9)
+- [ ] <a id="topic-5-5-10"></a> **[5.5.10](#topic-5-5-10)** [Tier 2: multi-tenant SaaS](QA-5.5.10-multi-tenant-saas.md#topic-5-5-10)
+- [ ] <a id="topic-5-5-11"></a> **[5.5.11](#topic-5-5-11)** [Tier 2: news feed](QA-5.5.11-news-feed.md#topic-5-5-11)
+- [ ] <a id="topic-5-5-12"></a> **[5.5.12](#topic-5-5-12)** [Tier 2: autocomplete](QA-5.5.12-autocomplete.md#topic-5-5-12)
+- [ ] <a id="topic-5-5-13"></a> **[5.5.13](#topic-5-5-13)** [Tier 2: unique-ID service](QA-5.5.13-unique-id-service.md#topic-5-5-13)
+- [ ] <a id="topic-5-5-14"></a> **[5.5.14](#topic-5-5-14)** [Tier 2: event/analytics ingestion](QA-5.5.14-event-and-analytics-ingestion.md#topic-5-5-14)
+- [ ] <a id="topic-5-5-15"></a> **[5.5.15](#topic-5-5-15)** [Tier 3 (AI/data): enterprise assistant (RAG + security + hallucination controls)](QA-5.5.15-enterprise-assistant.md#topic-5-5-15)
+- [ ] <a id="topic-5-5-16"></a> **[5.5.16](#topic-5-5-16)** [Tier 3 (AI/data): high-volume chatbot (1M requests; consistent answers; caching)](QA-5.5.16-high-volume-chatbot.md#topic-5-5-16)
+- [ ] <a id="topic-5-5-17"></a> **[5.5.17](#topic-5-5-17)** [Tier 3 (AI/data): document-intelligence pipeline](QA-5.5.17-document-intelligence-pipeline.md#topic-5-5-17)
+- [ ] <a id="topic-5-5-18"></a> **[5.5.18](#topic-5-5-18)** [Tier 3 (AI/data): voice-agent platform](QA-5.5.18-voice-agent-platform.md#topic-5-5-18)
+- [ ] <a id="topic-5-5-19"></a> **[5.5.19](#topic-5-5-19)** [Tier 3 (AI/data): agent workflow engine](QA-5.5.19-agent-workflow-engine.md#topic-5-5-19)
+- [ ] <a id="topic-5-5-20"></a> **[5.5.20](#topic-5-5-20)** [Tier 3 (AI/data): end-to-end data pipeline](QA-5.5.20-end-to-end-data-pipeline.md#topic-5-5-20)
 
 <a id="topic-5-6"></a>
 
 ### 5.6 Low-level design and OOP
 
-- [ ] <a id="topic-5-6-1"></a> **[5.6.1](#topic-5-6-1)** SOLID
-- [ ] <a id="topic-5-6-2"></a> **[5.6.2](#topic-5-6-2)** Composition vs inheritance
-- [ ] <a id="topic-5-6-3"></a> **[5.6.3](#topic-5-6-3)** Strategy pattern
-- [ ] <a id="topic-5-6-4"></a> **[5.6.4](#topic-5-6-4)** Factory pattern
-- [ ] <a id="topic-5-6-5"></a> **[5.6.5](#topic-5-6-5)** Observer pattern
-- [ ] <a id="topic-5-6-6"></a> **[5.6.6](#topic-5-6-6)** State pattern
-- [ ] <a id="topic-5-6-7"></a> **[5.6.7](#topic-5-6-7)** Thread-safety basics
-- [ ] <a id="topic-5-6-8"></a> **[5.6.8](#topic-5-6-8)** Code a parking lot from scratch
-- [ ] <a id="topic-5-6-9"></a> **[5.6.9](#topic-5-6-9)** Code an LRU cache from scratch
-- [ ] <a id="topic-5-6-10"></a> **[5.6.10](#topic-5-6-10)** Code a rate limiter from scratch
-- [ ] <a id="topic-5-6-11"></a> **[5.6.11](#topic-5-6-11)** Code a Splitwise ledger from scratch
-- [ ] <a id="topic-5-6-12"></a> **[5.6.12](#topic-5-6-12)** Code BookMyShow LLD from scratch
+- [ ] <a id="topic-5-6-1"></a> **[5.6.1](#topic-5-6-1)** [SOLID](QA-5.6.1-solid.md#topic-5-6-1)
+- [ ] <a id="topic-5-6-2"></a> **[5.6.2](#topic-5-6-2)** [Composition vs inheritance](QA-5.6.2-composition-vs-inheritance.md#topic-5-6-2)
+- [ ] <a id="topic-5-6-3"></a> **[5.6.3](#topic-5-6-3)** [Strategy pattern](QA-5.6.3-strategy-pattern.md#topic-5-6-3)
+- [ ] <a id="topic-5-6-4"></a> **[5.6.4](#topic-5-6-4)** [Factory pattern](QA-5.6.4-factory-pattern.md#topic-5-6-4)
+- [ ] <a id="topic-5-6-5"></a> **[5.6.5](#topic-5-6-5)** [Observer pattern](QA-5.6.5-observer-pattern.md#topic-5-6-5)
+- [ ] <a id="topic-5-6-6"></a> **[5.6.6](#topic-5-6-6)** [State pattern](QA-5.6.6-state-pattern.md#topic-5-6-6)
+- [ ] <a id="topic-5-6-7"></a> **[5.6.7](#topic-5-6-7)** [Thread-safety basics](QA-5.6.7-thread-safety-basics.md#topic-5-6-7)
+- [ ] <a id="topic-5-6-8"></a> **[5.6.8](#topic-5-6-8)** [Code a parking lot from scratch](QA-5.6.8-parking-lot-from-scratch.md#topic-5-6-8)
+- [ ] <a id="topic-5-6-9"></a> **[5.6.9](#topic-5-6-9)** [Code an LRU cache from scratch](QA-5.6.9-lru-cache-from-scratch.md#topic-5-6-9)
+- [ ] <a id="topic-5-6-10"></a> **[5.6.10](#topic-5-6-10)** [Code a rate limiter from scratch](QA-5.6.10-rate-limiter-from-scratch.md#topic-5-6-10)
+- [ ] <a id="topic-5-6-11"></a> **[5.6.11](#topic-5-6-11)** [Code a Splitwise ledger from scratch](QA-5.6.11-splitwise-ledger-from-scratch.md#topic-5-6-11)
+- [ ] <a id="topic-5-6-12"></a> **[5.6.12](#topic-5-6-12)** [Code BookMyShow LLD from scratch](QA-5.6.12-bookmyshow-lld-from-scratch.md#topic-5-6-12)
 
 <a id="topic-5-7"></a>
 
