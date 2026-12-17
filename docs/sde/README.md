@@ -572,10 +572,10 @@ Metadata: baseline 2 · **P1** (rewritten)
 
 ### 5.7 Non-functional design lenses
 
-- [ ] <a id="topic-5-7-1"></a> **[5.7.1](#topic-5-7-1)** End every design with security and multi-tenancy considerations
-- [ ] <a id="topic-5-7-2"></a> **[5.7.2](#topic-5-7-2)** Observability
-- [ ] <a id="topic-5-7-3"></a> **[5.7.3](#topic-5-7-3)** Cost
-- [ ] <a id="topic-5-7-4"></a> **[5.7.4](#topic-5-7-4)** Reliability and SLOs
+- [ ] <a id="topic-5-7-1"></a> **[5.7.1](#topic-5-7-1)** [End every design with security and multi-tenancy considerations](QA-5.7.1-security-and-multi-tenancy-design-review.md#topic-5-7-1)
+- [ ] <a id="topic-5-7-2"></a> **[5.7.2](#topic-5-7-2)** [Observability](QA-5.7.2-observability.md#topic-5-7-2)
+- [ ] <a id="topic-5-7-3"></a> **[5.7.3](#topic-5-7-3)** [Cost](QA-5.7.3-cost.md#topic-5-7-3)
+- [ ] <a id="topic-5-7-4"></a> **[5.7.4](#topic-5-7-4)** [Reliability and SLOs](QA-5.7.4-reliability-and-slos.md#topic-5-7-4)
 
 <a id="topic-5-8"></a>
 
@@ -602,34 +602,34 @@ Metadata: baseline 2 · **P1** (rewritten)
 
 ### 5.10 Distributed-systems depth
 
-- [ ] <a id="topic-5-10-1"></a> **[5.10.1](#topic-5-10-1)** Linearizability vs serializability
-- [ ] <a id="topic-5-10-2"></a> **[5.10.2](#topic-5-10-2)** Eventual, causal, and session consistency
-- [ ] <a id="topic-5-10-3"></a> **[5.10.3](#topic-5-10-3)** Replication/quorum trade-offs and network-partition behavior
-- [ ] <a id="topic-5-10-4"></a> **[5.10.4](#topic-5-10-4)** Leader election and consensus fundamentals
-- [ ] <a id="topic-5-10-5"></a> **[5.10.5](#topic-5-10-5)** Distinguish leader election from safety of subsequent writes
-- [ ] <a id="topic-5-10-6"></a> **[5.10.6](#topic-5-10-6)** Trace a small consensus log example without requiring a production consensus implementation
-- [ ] <a id="topic-5-10-7"></a> **[5.10.7](#topic-5-10-7)** Physical vs logical clocks
-- [ ] <a id="topic-5-10-8"></a> **[5.10.8](#topic-5-10-8)** Ordering scope and duplicate/out-of-order events
-- [ ] <a id="topic-5-10-9"></a> **[5.10.9](#topic-5-10-9)** Leases and fencing tokens
-- [ ] <a id="topic-5-10-10"></a> **[5.10.10](#topic-5-10-10)** Why a distributed lock alone cannot make every side effect safe
-- [ ] <a id="topic-5-10-11"></a> **[5.10.11](#topic-5-10-11)** Trace commit, publish, consume, and acknowledgement crash boundaries
-- [ ] <a id="topic-5-10-12"></a> **[5.10.12](#topic-5-10-12)** Define guarantees at each boundary and how reconciliation repairs uncertain outcomes
+- [ ] <a id="topic-5-10-1"></a> **[5.10.1](#topic-5-10-1)** [Linearizability vs serializability](QA-5.10.1-linearizability-vs-serializability.md#topic-5-10-1)
+- [ ] <a id="topic-5-10-2"></a> **[5.10.2](#topic-5-10-2)** [Eventual, causal, and session consistency](QA-5.10.2-eventual-causal-and-session-consistency.md#topic-5-10-2)
+- [ ] <a id="topic-5-10-3"></a> **[5.10.3](#topic-5-10-3)** [Replication/quorum trade-offs and network-partition behavior](QA-5.10.3-replication-quorums-and-partitions.md#topic-5-10-3)
+- [ ] <a id="topic-5-10-4"></a> **[5.10.4](#topic-5-10-4)** [Leader election and consensus fundamentals](QA-5.10.4-leader-election-and-consensus.md#topic-5-10-4)
+- [ ] <a id="topic-5-10-5"></a> **[5.10.5](#topic-5-10-5)** [Distinguish leader election from safety of subsequent writes](QA-5.10.5-leader-election-vs-write-safety.md#topic-5-10-5)
+- [ ] <a id="topic-5-10-6"></a> **[5.10.6](#topic-5-10-6)** [Trace a small consensus log example without requiring a production consensus implementation](QA-5.10.6-small-consensus-log-trace.md#topic-5-10-6)
+- [ ] <a id="topic-5-10-7"></a> **[5.10.7](#topic-5-10-7)** [Physical vs logical clocks](QA-5.10.7-physical-vs-logical-clocks.md#topic-5-10-7)
+- [ ] <a id="topic-5-10-8"></a> **[5.10.8](#topic-5-10-8)** [Ordering scope and duplicate/out-of-order events](QA-5.10.8-ordering-scope-and-event-delivery.md#topic-5-10-8)
+- [ ] <a id="topic-5-10-9"></a> **[5.10.9](#topic-5-10-9)** [Leases and fencing tokens](QA-5.10.9-leases-and-fencing-tokens.md#topic-5-10-9)
+- [ ] <a id="topic-5-10-10"></a> **[5.10.10](#topic-5-10-10)** [Why a distributed lock alone cannot make every side effect safe](QA-5.10.10-limits-of-distributed-lock-side-effect-safety.md#topic-5-10-10)
+- [ ] <a id="topic-5-10-11"></a> **[5.10.11](#topic-5-10-11)** [Trace commit, publish, consume, and acknowledgement crash boundaries](QA-5.10.11-commit-publish-consume-ack-crash-boundaries.md#topic-5-10-11)
+- [ ] <a id="topic-5-10-12"></a> **[5.10.12](#topic-5-10-12)** [Define guarantees at each boundary and how reconciliation repairs uncertain outcomes](QA-5.10.12-boundary-guarantees-and-reconciliation.md#topic-5-10-12)
 
 <a id="topic-5-11"></a>
 
 ### 5.11 Architectural judgment
 
-- [ ] <a id="topic-5-11-1"></a> **[5.11.1](#topic-5-11-1)** define business invariants and consistency boundaries
-- [ ] <a id="topic-5-11-2"></a> **[5.11.2](#topic-5-11-2)** start with the smallest design that satisfies requirements
-- [ ] <a id="topic-5-11-3"></a> **[5.11.3](#topic-5-11-3)** justify every queue/cache/service split with a requirement or measurement
-- [ ] <a id="topic-5-11-4"></a> **[5.11.4](#topic-5-11-4)** write a migration path when constraints change
+- [ ] <a id="topic-5-11-1"></a> **[5.11.1](#topic-5-11-1)** [define business invariants and consistency boundaries](QA-5.11.1-business-invariants-and-consistency-boundaries.md#topic-5-11-1)
+- [ ] <a id="topic-5-11-2"></a> **[5.11.2](#topic-5-11-2)** [start with the smallest design that satisfies requirements](QA-5.11.2-smallest-design-that-satisfies-requirements.md#topic-5-11-2)
+- [ ] <a id="topic-5-11-3"></a> **[5.11.3](#topic-5-11-3)** [justify every queue/cache/service split with a requirement or measurement](QA-5.11.3-justify-queues-caches-and-service-splits.md#topic-5-11-3)
+- [ ] <a id="topic-5-11-4"></a> **[5.11.4](#topic-5-11-4)** [write a migration path when constraints change](QA-5.11.4-migration-path-when-constraints-change.md#topic-5-11-4)
 
 <a id="topic-5-12"></a>
 
 ### 5.12 Scenario precision
 
-- [ ] <a id="topic-5-12-1"></a> **[5.12.1](#topic-5-12-1)** give scale a time unit, peak factor, payload distribution, concurrency, and read/write mix
-- [ ] <a id="topic-5-12-2"></a> **[5.12.2](#topic-5-12-2)** replace vague scale claims such as "1M requests" with explicit assumptions in each exercise
+- [ ] <a id="topic-5-12-1"></a> **[5.12.1](#topic-5-12-1)** [give scale a time unit, peak factor, payload distribution, concurrency, and read/write mix](QA-5.12.1-scale-time-peaks-payloads-concurrency-and-mix.md#topic-5-12-1)
+- [ ] <a id="topic-5-12-2"></a> **[5.12.2](#topic-5-12-2)** [replace vague scale claims such as "1M requests" with explicit assumptions in each exercise](QA-5.12.2-replace-vague-scale-claims-with-explicit-assumptions.md#topic-5-12-2)
 
 <a id="chapter-6"></a>
 

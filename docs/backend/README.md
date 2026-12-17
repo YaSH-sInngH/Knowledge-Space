@@ -270,10 +270,21 @@
 
 ### Chapter 24: Design Patterns
 
-- Creational: Singleton, Factory, Abstract Factory, Builder, Prototype
+<!-- - Creational: Singleton, Factory, Abstract Factory, Builder, Prototype
 - Structural: Adapter, Decorator, Proxy, Facade, Composite, Bridge, Flyweight
 - Behavioral: Strategy, Observer, Command, State, Template Method, Chain of Responsibility, Iterator, Mediator, Visitor
-- Anti-patterns and when not to use patterns
+- Anti-patterns and when not to use patterns -->
+
+- [The Opening Hook and the Method](./p2c24-QA-Design-Patterns.md#1-the-opening-hook-and-the-method)
+- [Creational Patterns I: Singleton, Factory Method and Abstract Factory](./p2c24-QA-Design-Patterns.md#2-creational-patterns-i-singleton-factory-method-and-abstract-factory)
+- [Creational Patterns II: Builder and Prototype](./p2c24-QA-Design-Patterns.md#3-creational-patterns-ii-builder-and-prototype)
+- [Structural Patterns I: Adapter, Facade and Proxy](./p2c24-QA-Design-Patterns.md#4-structural-patterns-i-adapter-facade-and-proxy)
+- [Structural Patterns II: Decorator, Composite, Bridge and Flyweight](./p2c24-QA-Design-Patterns.md#5-structural-patterns-ii-decorator-composite-bridge-and-flyweight)
+- [Behavioral Patterns I: Strategy, State and Template Method](./p2c24-QA-Design-Patterns.md#6-behavioral-patterns-i-strategy-state-and-template-method)
+- [Behavioral Patterns II: Observer, Command and Mediator](./p2c24-QA-Design-Patterns.md#7-behavioral-patterns-ii-observer-command-and-mediator)
+- [Behavioral Patterns III: Chain of Responsibility, Iterator and Visitor](./p2c24-QA-Design-Patterns.md#8-behavioral-patterns-iii-chain-of-responsibility-iterator-and-visitor)
+- [Anti-Patterns and When Not to Use Patterns](./p2c24-QA-Design-Patterns.md#9-anti-patterns-and-when-not-to-use-patterns)
+- [Takeaway](./p2c24-QA-Design-Patterns.md#10-takeaway)
 
 ### Chapter 25: Concurrency in LLD
 

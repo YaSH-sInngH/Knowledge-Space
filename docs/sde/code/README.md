@@ -32,6 +32,36 @@ Run the low-level design examples independently:
 python code/check_examples.py --prefix 5.6 --run
 ```
 
+Run the non-functional design examples independently:
+
+```sh
+python code/check_examples.py --prefix 5.7 --run
+```
+
+Run the distributed-systems depth examples independently:
+
+```sh
+python code/check_examples.py --prefix 5.10 --run
+```
+
+The 5.10 consensus examples are scheduled protocol-rule models. Unit 5.10.9 uses local SQLite transactions, and 5.10.11 starts child processes and exits them abruptly against temporary SQLite files. These checks do not run a production consensus cluster, real broker, or external provider.
+
+Run the architectural-judgment examples independently:
+
+```sh
+python code/check_examples.py --prefix 5.11 --run
+```
+
+Unit 5.11.2 is conceptual and has no runnable example. Units 5.11.1 and 5.11.4 exercise local SQLite transactions; 5.11.3 computes a synthetic scheduling/cache-cost model rather than a production performance measurement.
+
+Run the scenario-precision examples independently:
+
+```sh
+python code/check_examples.py --prefix 5.12 --run
+```
+
+Both 5.12 examples calculate hypothetical workload records. They generate no network load and establish neither measured throughput nor a deployed latency objective.
+
 ## Example index
 
 - 5.3.1: [balancing_trace.py](5.3.1/balancing_trace.py) — [lesson](../QA-5.3.1-l4-vs-l7-load-balancers-and-balancing-algorithms.md).
@@ -94,3 +124,24 @@ python code/check_examples.py --prefix 5.6 --run
 - 5.6.10: [rate_limiter.py](5.6.10/rate_limiter.py) — [lesson](../QA-5.6.10-rate-limiter-from-scratch.md).
 - 5.6.11: [expense_ledger.py](5.6.11/expense_ledger.py) — [lesson](../QA-5.6.11-splitwise-ledger-from-scratch.md).
 - 5.6.12: [seat_booking.py](5.6.12/seat_booking.py) — [lesson](../QA-5.6.12-bookmyshow-lld-from-scratch.md).
+- 5.7.1: [export_boundary.py](5.7.1/export_boundary.py) — [lesson](../QA-5.7.1-security-and-multi-tenancy-design-review.md).
+- 5.7.2: [request_evidence.py](5.7.2/request_evidence.py) — [lesson](../QA-5.7.2-observability.md).
+- 5.7.3: [cost_model.py](5.7.3/cost_model.py) — [lesson](../QA-5.7.3-cost.md).
+- 5.7.4: [slo_budget.py](5.7.4/slo_budget.py) — [lesson](../QA-5.7.4-reliability-and-slos.md).
+- 5.10.1: [history_orders.py](5.10.1/history_orders.py) — [lesson](../QA-5.10.1-linearizability-vs-serializability.md).
+- 5.10.2: [causal_visibility.py](5.10.2/causal_visibility.py) — [lesson](../QA-5.10.2-eventual-causal-and-session-consistency.md).
+- 5.10.3: [quorum_sets.py](5.10.3/quorum_sets.py) — [lesson](../QA-5.10.3-replication-quorums-and-partitions.md).
+- 5.10.4: [election_votes.py](5.10.4/election_votes.py) — [lesson](../QA-5.10.4-leader-election-and-consensus.md).
+- 5.10.5: [leader_write_boundary.py](5.10.5/leader_write_boundary.py) — [lesson](../QA-5.10.5-leader-election-vs-write-safety.md).
+- 5.10.6: [consensus_log_trace.py](5.10.6/consensus_log_trace.py) — [lesson](../QA-5.10.6-small-consensus-log-trace.md).
+- 5.10.7: [clock_orders.py](5.10.7/clock_orders.py) — [lesson](../QA-5.10.7-physical-vs-logical-clocks.md).
+- 5.10.8: [ordered_projection.py](5.10.8/ordered_projection.py) — [lesson](../QA-5.10.8-ordering-scope-and-event-delivery.md).
+- 5.10.9: [lease_fences.py](5.10.9/lease_fences.py) — [lesson](../QA-5.10.9-leases-and-fencing-tokens.md).
+- 5.10.10: [locked_side_effect.py](5.10.10/locked_side_effect.py) — [lesson](../QA-5.10.10-limits-of-distributed-lock-side-effect-safety.md).
+- 5.10.11: [crash_boundaries.py](5.10.11/crash_boundaries.py) — [lesson](../QA-5.10.11-commit-publish-consume-ack-crash-boundaries.md).
+- 5.10.12: [uncertain_outcomes.py](5.10.12/uncertain_outcomes.py) — [lesson](../QA-5.10.12-boundary-guarantees-and-reconciliation.md).
+- 5.11.1: [quota_invariant.py](5.11.1/quota_invariant.py) — [lesson](../QA-5.11.1-business-invariants-and-consistency-boundaries.md).
+- 5.11.3: [component_evidence.py](5.11.3/component_evidence.py) — [lesson](../QA-5.11.3-justify-queues-caches-and-service-splits.md).
+- 5.11.4: [projection_migration.py](5.11.4/projection_migration.py) — [lesson](../QA-5.11.4-migration-path-when-constraints-change.md).
+- 5.12.1: [workload_dimensions.py](5.12.1/workload_dimensions.py) — [lesson](../QA-5.12.1-scale-time-peaks-payloads-concurrency-and-mix.md).
+- 5.12.2: [explicit_scenarios.py](5.12.2/explicit_scenarios.py) — [lesson](../QA-5.12.2-replace-vague-scale-claims-with-explicit-assumptions.md).

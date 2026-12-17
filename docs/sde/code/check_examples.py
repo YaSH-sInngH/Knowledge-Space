@@ -14,7 +14,7 @@ def main():
     parser.add_argument('--prefix', default='', help='unit prefix, for example 5.4 or 5.4.1')
     args = parser.parse_args()
     readme = (ROOT/'README.md').read_text()
-    pages = [p for section in ('5.3', '5.4', '5.5', '5.6')
+    pages = [p for section in ('5.3', '5.4', '5.5', '5.6', '5.7', '5.10', '5.11', '5.12')
              for p in ROOT.glob(f'QA-{section}.*.md')]
     pages.sort(key=lambda p: tuple(map(int, p.name.split('-')[1].split('.'))))
     pages = [p for p in pages if not args.prefix or p.name.split('-')[1] == args.prefix
